@@ -7,27 +7,31 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231b1815'/><text x='16' y='21' font-family='sans-serif' font-size='13' font-weight='700' fill='%23faf8f5' text-anchor='middle'>CH</text></svg>" />
   <style>
     :root {
-      --background: #f8f6f2;
+      --background: #f2f1ed;
       --content: #ffffff;
       --card: #ffffff;
-      --sidebar: #f2eee8;
-      --card-border: #ebe5dc;
-      --border: #ddd5c9;
-      --foreground: #1b1815;
-      --muted-foreground: #665f56;
-      --placeholder: #9a9186;
-      --primary: #1b1815;
-      --primary-foreground: #faf8f5;
-      --secondary: #efe9df;
-      --secondary-foreground: #2a241f;
-      --accent: #e7dfd3;
-      --link: #0f56b3;
-      --success: #15803d;
+      --sidebar: #f7f6f3;
+      --card-border: #e7e5df;
+      --border: #d6d3cb;
+      --foreground: #141312;
+      --muted-foreground: #66645e;
+      --placeholder: #9b978e;
+      --primary: #161514;
+      --primary-foreground: #ffffff;
+      --secondary: #eceae4;
+      --secondary-foreground: #262421;
+      --accent: #e3e0d8;
+      --link: #1d4ed8;
+      --success: #047857;
       --warning: #b45309;
-      --error: #b91c1c;
-      --chart-1: #0f56b3;
+      --error: #dc2626;
+      --shopify-bg: #f5f9ff;
+      --shopify-head: #e9f2fe;
+      --shopify-border: #cfe0fb;
+      --shopify-ink: #1e3a8a;
+      --chart-1: #1d4ed8;
       --chart-2: #b45309;
-      --chart-3: #15803d;
+      --chart-3: #047857;
       --chart-4: #0e7490;
       --chart-5: #be123c;
       --chart-6: #6d28d9;
@@ -187,13 +191,13 @@
 
     /* Colors & Surfaces */
     .bg-\[var\(--background\)\] { background-color: var(--background); }
-    .bg-\[var\(--background\)\]\/60 { background-color: rgba(248, 246, 242, 0.6); }
-    .bg-\[var\(--background\)\]\/70 { background-color: rgba(248, 246, 242, 0.7); }
-    .bg-\[var\(--background\)\]\/95 { background-color: rgba(248, 246, 242, 0.95); }
+    .bg-\[var\(--background\)\]\/60 { background-color: rgba(242, 241, 237, 0.65); }
+    .bg-\[var\(--background\)\]\/70 { background-color: rgba(242, 241, 237, 0.78); }
+    .bg-\[var\(--background\)\]\/95 { background-color: rgba(255, 255, 255, 0.96); }
     .bg-\[var\(--card\)\] { background-color: var(--card); }
     .bg-\[var\(--primary\)\] { background-color: var(--primary); }
     .bg-\[var\(--secondary\)\] { background-color: var(--secondary); }
-    .bg-\[var\(--secondary\)\]\/60 { background-color: rgba(239, 233, 223, 0.6); }
+    .bg-\[var\(--secondary\)\]\/60 { background-color: rgba(236, 234, 228, 0.65); }
     .bg-\[var\(--foreground\)\] { background-color: var(--foreground); }
     .bg-\[var\(--success\)\] { background-color: var(--success); }
     .bg-black\/50 { background-color: rgba(0, 0, 0, 0.5); }
@@ -210,7 +214,7 @@
     .accent-\[var\(--primary\)\] { accent-color: var(--primary); }
     .opacity-70 { opacity: 0.7; }
     .opacity-75 { opacity: 0.75; }
-    .backdrop-blur { backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+    .backdrop-blur { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
     .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.12), 0 4px 6px -4px rgba(0,0,0,0.08); }
 
     /* Borders & Dividers */
@@ -235,15 +239,15 @@
     .cursor-pointer { cursor: pointer; }
     .transition { transition: all 0.15s ease; }
     .hover\:bg-\[var\(--secondary\)\]:hover { background-color: var(--secondary); }
-    .hover\:bg-\[var\(--background\)\]\/70:hover { background-color: rgba(248, 246, 242, 0.7); }
-    .hover\:border-\[var\(--primary\)\]\/50:hover { border-color: rgba(27, 24, 21, 0.5); }
+    .hover\:bg-\[var\(--background\)\]\/70:hover { background-color: rgba(242, 241, 237, 0.75); }
+    .hover\:border-\[var\(--primary\)\]\/50:hover { border-color: rgba(22, 21, 20, 0.45); }
     .hover\:text-\[var\(--foreground\)\]:hover { color: var(--foreground); }
     .hover\:text-\[var\(--error\)\]:hover { color: var(--error); }
     .hover\:opacity-90:hover { opacity: 0.9; }
     .hover\:opacity-95:hover { opacity: 0.95; }
     .hover\:underline:hover { text-decoration: underline; }
     .focus\:outline-none:focus { outline: none; }
-    .focus\:ring-2:focus { box-shadow: 0 0 0 2px rgba(27, 24, 21, 0.25); }
+    .focus\:ring-2:focus { box-shadow: 0 0 0 2px rgba(22, 21, 20, 0.22); }
 
     /* Responsive Breakpoints */
     @media (min-width: 640px) {
@@ -281,38 +285,188 @@
     .fade-in { animation: fadeIn 0.2s ease-out; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* v2.2 Dual-Title & Shopify Search Engine Listing Polish */
+    /* v2.3 Visual Hierarchy & Tonal Contrast System */
+    .site-header {
+      background-color: rgba(255, 255, 255, 0.96);
+      box-shadow: 0 1px 3px rgba(17, 24, 39, 0.045);
+    }
+    .surface-card {
+      background-color: #ffffff;
+      border: 1px solid #dfddd6;
+      box-shadow: 0 2px 6px rgba(17, 24, 39, 0.035), 0 1px 2px rgba(17, 24, 39, 0.02);
+    }
+    .surface-card-quiet {
+      background-color: #faf9f6;
+      border: 1px solid #e7e5de;
+      box-shadow: 0 1px 2px rgba(17, 24, 39, 0.02);
+    }
     .title-result-card {
-      box-shadow: 0 1px 2px rgba(27, 24, 21, 0.04);
+      background-color: #ffffff;
+      border: 1px solid #dcdad2;
+      border-radius: 0.875rem;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(17, 24, 39, 0.04), 0 1px 2px rgba(17, 24, 39, 0.025);
+      transition: box-shadow 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
     }
     .title-result-card:hover {
-      box-shadow: 0 4px 14px rgba(27, 24, 21, 0.06);
+      border-color: #c2bfb5;
+      box-shadow: 0 6px 20px rgba(17, 24, 39, 0.07);
+    }
+    .title-result-card.is-recommended {
+      border-color: #d9c59a;
     }
     .title-result-card.is-selected {
-      box-shadow: 0 0 0 1px var(--primary), 0 6px 18px rgba(27, 24, 21, 0.08);
+      border-color: #161514;
+      box-shadow: 0 0 0 1px #161514, 0 10px 26px rgba(17, 24, 39, 0.09);
     }
+    .card-head-bar {
+      background-color: #faf9f6;
+      border-bottom: 1px solid #eae8e1;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .title-result-card.is-recommended .card-head-bar {
+      background: linear-gradient(180deg, #fffdf7 0%, #fbf4e4 100%);
+      border-bottom-color: #efe1be;
+    }
+    .card-body-wrap {
+      padding: 1.1rem 1.25rem 1.15rem;
+    }
+    .strategy-num {
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: 0.5rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      background-color: #eceae4;
+      color: #3f3c37;
+    }
+    .strategy-num.is-heavy {
+      background-color: #161514;
+      color: #ffffff;
+    }
+    .strategy-title {
+      font-size: 1.03rem;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      color: #111110;
+    }
+    .strategy-sub {
+      font-size: 0.75rem;
+      color: #6b6861;
+      margin-top: 0.15rem;
+    }
+    .role-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.18rem 0.55rem;
+      border-radius: 9999px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+    .role-gold { background-color: #fef3c7; color: #92400e; border: 1px solid #f6d37b; }
+    .role-cobalt { background-color: #eff6ff; color: #1d4ed8; border: 1px solid #bfd7fa; }
+    .role-emerald { background-color: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+    .role-rose { background-color: #fff1f2; color: #be123c; border: 1px solid #fecdd3; }
+    .role-indigo { background-color: #eef2ff; color: #4338ca; border: 1px solid #c7d2fe; }
+
+    .seo-score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 0.5rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .score-high { background-color: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+    .score-mid { background-color: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
+    .score-low { background-color: #fffbeb; color: #92400e; border: 1px solid #fde68a; }
+
+    .reach-kpi-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.55rem;
+      border-radius: 0.5rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background-color: #ffffff;
+      color: #4b4843;
+      border: 1px solid #e2dfd8;
+    }
+
+    /* Dedicated Shopify Top Control Bar (Cohesive Cobalt Family) */
     .page-title-bar {
-      background: linear-gradient(180deg, #faf8f4 0%, #f5f0e8 100%);
-      border: 1px solid var(--border);
+      background: linear-gradient(180deg, #f6faff 0%, #edf4fe 100%);
+      border: 1px solid var(--shopify-border);
       border-radius: 0.75rem;
-      padding: 0.65rem 0.875rem;
+      padding: 0.75rem 1rem;
     }
+
+    /* Focal Zone 1: Product Title H1 (Obsidian Anchor) */
     .h1-title-box {
-      background-color: var(--background);
-      border: 1px solid var(--card-border);
-      border-radius: 0.625rem;
-      padding: 0.75rem 0.875rem;
+      background-color: #fcfbf9;
+      border: 1px solid #e2dfd7;
+      border-radius: 0.675rem;
+      padding: 0.85rem 1rem;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
+    .h1-title-box:hover {
+      border-color: #c5c1b7;
+      background-color: #ffffff;
+    }
+    .h1-title-text {
+      font-size: 1.03rem;
+      font-weight: 700;
+      line-height: 1.42;
+      color: #111110;
+      letter-spacing: -0.01em;
+    }
+    .zone-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.16rem 0.5rem;
+      border-radius: 0.375rem;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      line-height: 1.25;
+    }
+    .zone-tag-h1 {
+      background-color: #161514;
+      color: #ffffff;
+    }
+    .zone-tag-shopify {
+      background-color: #1d4ed8;
+      color: #ffffff;
+    }
+
+    /* Focal Zone 2: Shopify Search Engine Listing (Cool Cobalt Family) */
     .seo-listing-panel {
-      background-color: #fbfaf7;
-      border: 1px solid var(--border);
-      border-radius: 0.625rem;
+      background-color: var(--shopify-bg);
+      border: 1px solid var(--shopify-border);
+      border-radius: 0.675rem;
       overflow: hidden;
     }
     .seo-listing-header {
-      background-color: #f3eee6;
-      border-bottom: 1px solid var(--card-border);
-      padding: 0.45rem 0.875rem;
+      background-color: var(--shopify-head);
+      border-bottom: 1px solid #d7e5fb;
+      padding: 0.5rem 1rem;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -320,47 +474,75 @@
       gap: 0.5rem;
     }
     .seo-field-row {
-      padding: 0.65rem 0.875rem;
+      padding: 0.7rem 1rem;
     }
     .seo-field-row + .seo-field-row {
-      border-top: 1px dashed var(--card-border);
+      border-top: 1px dashed #d5e2f7;
     }
-    .field-kicker {
+    .page-title-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #1d4ed8;
+    }
+    .meta-desc-value {
+      font-size: 0.8125rem;
+      line-height: 1.55;
+      color: #374151;
+    }
+    .url-handle-value {
+      font-size: 0.72rem;
+      color: #6b7280;
+    }
+
+    /* Light Metadata Area (De-emphasized Supporting Context) */
+    .kw-ghost-pill {
+      padding: 0.18rem 0.5rem;
+      border-radius: 0.375rem;
+      font-size: 0.71rem;
+      background-color: #f7f6f2;
+      border: 1px solid #e8e6df;
+      color: #524f49;
       display: inline-flex;
       align-items: center;
-      gap: 0.375rem;
-      font-size: 0.6875rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      color: var(--muted-foreground);
+      gap: 0.3rem;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
-    .field-kicker-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 9999px;
-      background-color: var(--primary);
-      display: inline-block;
+    .kw-ghost-pill:hover {
+      background-color: #eeece5;
+      border-color: #d6d3cb;
+      color: #141312;
     }
+    .rationale-note {
+      font-size: 0.74rem;
+      color: #6b6861;
+      line-height: 1.55;
+      border-top: 1px solid #efede7;
+      padding-top: 0.65rem;
+    }
+
     .status-pill {
       display: inline-flex;
       align-items: center;
       gap: 0.25rem;
-      padding: 0.125rem 0.45rem;
+      padding: 0.14rem 0.5rem;
       border-radius: 9999px;
       font-size: 0.6875rem;
       font-weight: 600;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       line-height: 1.25;
     }
-    .status-ok { background-color: #ecfdf3; color: #15803d; border: 1px solid #bbf7d0; }
-    .status-info { background-color: #eff6ff; color: #0f56b3; border: 1px solid #bfdbfe; }
+    .status-ok { background-color: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+    .status-info { background-color: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
     .status-warn { background-color: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
-    .status-err { background-color: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+    .status-err { background-color: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+
     .char-meter {
-      width: 4.25rem;
-      height: 0.3rem;
+      width: 4.5rem;
+      height: 0.32rem;
       border-radius: 9999px;
-      background-color: #e7dfd3;
+      background-color: #dce6f5;
       overflow: hidden;
       flex-shrink: 0;
     }
@@ -369,18 +551,59 @@
       border-radius: 9999px;
       transition: width 0.25s ease, background-color 0.2s ease;
     }
+
+    /* Tiered Action Buttons */
+    .btn-h1-copy {
+      background-color: #161514;
+      color: #ffffff;
+      border: 1px solid #161514;
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgba(17, 24, 39, 0.14);
+    }
+    .btn-h1-copy:hover { background-color: #2b2926; }
     .btn-page-title-copy {
-      background-color: #eef4fc;
-      color: #0f56b3;
-      border: 1px solid #bfd7f7;
+      background-color: #1d4ed8;
+      color: #ffffff;
+      border: 1px solid #1d4ed8;
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgba(29, 78, 216, 0.18);
     }
     .btn-page-title-copy:hover {
-      background-color: #e1ecfa;
-      border-color: #8cb8f0;
+      background-color: #1e40af;
+      border-color: #1e40af;
+    }
+    .btn-subtle-action {
+      background-color: #ffffff;
+      color: #3f3c37;
+      border: 1px solid #dad7cf;
+      font-weight: 500;
+    }
+    .btn-subtle-action:hover {
+      background-color: #f4f3ef;
+      border-color: #c6c2b8;
+      color: #141312;
+    }
+
+    /* Right Sidebar Live Shopify Workbench */
+    .sidebar-editor-card {
+      background-color: #ffffff;
+      border: 1px solid var(--shopify-border);
+      border-radius: 0.875rem;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(29, 78, 216, 0.05);
+    }
+    .sidebar-editor-head {
+      background-color: var(--shopify-head);
+      border-bottom: 1px solid #d7e5fb;
+      padding: 0.7rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
     }
     .shopify-editor-field {
       width: 100%;
-      border: 1px solid var(--border);
+      border: 1px solid #d5dbe6;
       background-color: #ffffff;
       border-radius: 0.5rem;
       padding: 0.5rem 0.65rem;
@@ -392,16 +615,16 @@
     .shopify-editor-field:focus {
       outline: none;
       border-color: var(--link);
-      box-shadow: 0 0 0 2px rgba(15, 86, 179, 0.16);
+      box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.16);
     }
     .shopify-editor-field.is-over {
       border-color: var(--error);
-      box-shadow: 0 0 0 2px rgba(185, 28, 28, 0.14);
+      box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.14);
     }
     .shopify-slug-wrap {
       display: flex;
       align-items: center;
-      border: 1px solid var(--border);
+      border: 1px solid #d5dbe6;
       background-color: #ffffff;
       border-radius: 0.5rem;
       overflow: hidden;
@@ -409,15 +632,15 @@
     }
     .shopify-slug-wrap:focus-within {
       border-color: var(--link);
-      box-shadow: 0 0 0 2px rgba(15, 86, 179, 0.16);
+      box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.16);
     }
     .shopify-slug-prefix {
       padding: 0.45rem 0.5rem 0.45rem 0.65rem;
       font-size: 0.75rem;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       color: var(--muted-foreground);
-      background-color: #f6f3ee;
-      border-right: 1px solid var(--card-border);
+      background-color: #f4f6fa;
+      border-right: 1px solid #e2e8f0;
       user-select: none;
       flex-shrink: 0;
     }
@@ -432,23 +655,35 @@
     }
     .shopify-slug-input:focus { outline: none; }
     .mini-action-btn {
-      padding: 0.2rem 0.5rem;
+      padding: 0.2rem 0.52rem;
       border-radius: 0.375rem;
       font-size: 0.6875rem;
       font-weight: 500;
-      border: 1px solid var(--border);
+      border: 1px solid #d6d3cb;
       background-color: #ffffff;
-      color: var(--foreground);
+      color: #2c2a26;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .mini-action-btn:hover { background-color: #f2f1ed; border-color: #c2bfb6; }
+    .mini-action-primary {
+      padding: 0.2rem 0.55rem;
+      border-radius: 0.375rem;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      border: 1px solid #1d4ed8;
+      background-color: #1d4ed8;
+      color: #ffffff;
       cursor: pointer;
       transition: background-color 0.15s ease;
     }
-    .mini-action-btn:hover { background-color: var(--secondary); }
+    .mini-action-primary:hover { background-color: #1e40af; }
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 min-h-screen">
 
   <!-- Top Navigation Header -->
-  <header class="sticky top-0 z-30 bg-[var(--background)]/95 backdrop-blur border-b border-[var(--border)]">
+  <header class="site-header sticky top-0 z-30 backdrop-blur border-b border-[var(--card-border)]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
       <div class="flex flex-wrap items-center justify-between gap-3 py-3.5">
         <div class="flex items-center gap-3 min-w-0">
@@ -456,11 +691,11 @@
             CH
           </div>
           <div class="min-w-0">
-            <h1 class="text-base sm:text-lg font-semibold tracking-tight leading-tight truncate">
-              Cynosure WigSEO Studio <span class="px-1.5 py-0.5 text-xs font-mono rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] ml-1.5">v2.2</span> <span class="text-xs font-normal text-[var(--muted-foreground)] ml-1.5 hidden sm:inline">商品标题 (H1) 与 Page Title (≤70字) 独立分离 · Meta (≤160字) 精修工作台</span>
+            <h1 class="text-base sm:text-lg font-bold tracking-tight leading-tight truncate">
+              Cynosure WigSEO Studio <span class="px-1.5 py-0.5 text-xs font-mono rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] ml-1.5 font-semibold">v2.3</span> <span class="text-xs font-normal text-[var(--muted-foreground)] ml-1.5 hidden sm:inline">商品标题 (H1) 与 Page Title (≤70字) 独立分离 · Meta (≤160字) 精修工作台</span>
             </h1>
             <p class="text-xs text-[var(--muted-foreground)] truncate">
-              结合 US Google 搜索量 · 黑人女性真实搜法 · UNice / Nadula / Luvme 头部公式 · 内置 <span id="header-kw-count">202</span> 词库
+              结合 US Google 搜索量 · 黑人女性真实搜法 · UNice / Nadula / Luvme 头部公式 · 内置 <span id="header-kw-count">203</span> 词库
             </p>
           </div>
         </div>
@@ -507,21 +742,21 @@
     <section id="tab-generator" class="tab-panel fade-in space-y-6">
 
       <!-- HERO INPUT BAR: Single Source of Truth -->
-      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-4">
+      <div class="surface-card rounded-xl p-5 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 class="text-base font-semibold">给几个新品关键词，直接生成黑人女性爱搜的高转化 Google 标题</h2>
+            <h2 class="text-base font-bold tracking-tight">给几个新品关键词，直接生成黑人女性爱搜的高转化 Google 标题</h2>
             <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
               严格按你给的产品词生成（绝不乱加 4C Edges 或无关款式），自动匹配高搜索量大词与头牌命名结构，直接复制即可上架
             </p>
           </div>
           <div class="flex items-center gap-2">
             <button id="btn-clear-input" type="button"
-              class="px-3 py-1.5 text-xs rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-[var(--foreground)] cursor-pointer">
+              class="btn-subtle-action px-3 py-1.5 text-xs rounded-lg cursor-pointer transition">
               清空重新输入
             </button>
             <button id="btn-toggle-drawer" type="button"
-              class="px-3 py-1.5 text-xs font-medium rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 cursor-pointer">
+              class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 cursor-pointer transition">
               展开全品类属性词库 ▾
             </button>
           </div>
@@ -532,10 +767,10 @@
           <div class="relative flex-1 min-w-0">
             <input id="main-keyword-input" type="text"
               placeholder="输入任意中英文产品词，例如：8×5 pre cut lace with drawstring cap   或   大波浪, 蜂蜜金, 13x6蕾丝, 24寸"
-              class="w-full rounded-xl border border-[var(--border)] bg-[var(--background)] px-4 py-3 text-sm sm:text-base text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40" />
+              class="w-full rounded-xl border border-[var(--border)] bg-[var(--background)] px-4 py-3 text-sm sm:text-base font-medium text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40" />
           </div>
           <button id="btn-generate" type="button"
-            class="px-6 py-3 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-semibold hover:opacity-95 transition cursor-pointer shrink-0">
+            class="btn-h1-copy px-6 py-3 rounded-xl text-sm transition cursor-pointer shrink-0">
             生成 5 套高搜标题
           </button>
         </div>
@@ -545,17 +780,17 @@
           <label class="flex items-center gap-2">
             <span class="text-[var(--muted-foreground)] shrink-0">品牌名：</span>
             <input id="input-brand" type="text" value="Cynosure" placeholder="留空则不含品牌"
-              class="w-28 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 py-1 text-xs text-[var(--foreground)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40" />
+              class="w-28 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 py-1 text-xs font-medium text-[var(--foreground)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/40" />
           </label>
 
           <label class="flex items-center gap-1.5 cursor-pointer select-none">
             <input id="toggle-include-brand" type="checkbox" checked class="accent-[var(--primary)]" />
-            <span class="text-[var(--foreground)]">标题含品牌名</span>
+            <span class="text-[var(--foreground)] font-medium">标题含品牌名</span>
           </label>
 
           <label class="flex items-center gap-1.5 cursor-pointer select-none" title="当你的产品带 pre-cut lace / drawstring / half wig 等免胶特征时，自动补充黑人女性最高搜词 Glueless (135K) 与 Wear and Go (33.1K)">
             <input id="toggle-smart-boost" type="checkbox" checked class="accent-[var(--primary)]" />
-            <span class="text-[var(--foreground)]">智能补齐黑人女性高搜隐含词（如 Glueless / Wear &amp; Go）</span>
+            <span class="text-[var(--foreground)] font-medium">智能补齐黑人女性高搜隐含词（如 Glueless / Wear &amp; Go）</span>
           </label>
 
           <div class="flex items-center gap-1.5">
@@ -584,19 +819,18 @@
           </div>
         </div>
 
-        <!-- Dedicated Shopify Page Title & Meta Controls (Separate from Product Title H1) -->
+        <!-- Dedicated Shopify Page Title & Meta Controls (Cohesive Cobalt Family) -->
         <div class="page-title-bar space-y-2 text-xs">
           <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <div class="inline-flex items-center gap-1.5 font-semibold text-[var(--foreground)] shrink-0">
-              <span class="field-kicker-dot"></span>
-              <span>Shopify 搜索引擎列表独立选项</span>
-              <span class="status-pill status-info">与产品标题分开</span>
+            <div class="inline-flex items-center gap-2 shrink-0">
+              <span class="zone-tag zone-tag-shopify">Shopify SEO 独立选项</span>
+              <span class="font-semibold text-[var(--foreground)]">与产品标题 (H1) 分开控字</span>
             </div>
 
             <div class="flex items-center gap-1.5">
               <span class="text-[var(--muted-foreground)]">Page Title 策略：</span>
               <select id="select-page-title-mode"
-                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs text-[var(--foreground)]">
+                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs font-medium text-[var(--foreground)]">
                 <option value="auto">按各方案风格智能配对（推荐 · 严格控字）</option>
                 <option value="luvme">Luvme 极简高点击（核心大词 | 卖点 - 品牌）</option>
                 <option value="brand_first">品牌前置精简版（品牌 + 核心大词 + Wig）</option>
@@ -605,9 +839,9 @@
             </div>
 
             <div class="flex items-center gap-1.5">
-              <span class="text-[var(--muted-foreground)]">Page Title 字数上限：</span>
+              <span class="text-[var(--muted-foreground)]">字数上限：</span>
               <select id="select-page-title-limit"
-                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs text-[var(--foreground)] font-mono">
+                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs font-medium text-[var(--foreground)] font-mono">
                 <option value="70">≤ 70 字符（Shopify 硬上限）</option>
                 <option value="65">≤ 65 字符（均衡推荐）</option>
                 <option value="60">≤ 60 字符（Google 零截断）</option>
@@ -615,9 +849,9 @@
             </div>
 
             <div class="flex items-center gap-1.5">
-              <span class="text-[var(--muted-foreground)]">Meta 描述润色风格：</span>
+              <span class="text-[var(--muted-foreground)]">Meta 风格：</span>
               <select id="select-meta-style"
-                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs text-[var(--foreground)]">
+                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs font-medium text-[var(--foreground)]">
                 <option value="conversion">高转化种草型（≤160字）</option>
                 <option value="benefit">痛点融肤卖点型（≤160字）</option>
                 <option value="concise">极简干货规格型（≤160字）</option>
@@ -625,7 +859,7 @@
             </div>
           </div>
           <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-            产品标题（H1）可写全词抢占站内与长尾流量；<strong>Page Title（≤70字）</strong>与 <strong>Meta Description（≤160字）</strong>独立精简润色，直接复制填入 Shopify 底部 <em>Search engine listing</em>，绝不会出现单词截断。
+            <strong class="text-[var(--foreground)]">黑色区</strong> = 商品页产品标题 H1（可写全词）；<strong class="text-[var(--link)]">蓝色区</strong> = Shopify 底部 Search engine listing（Page Title ≤70 字、Meta ≤160 字），分栏复制零截断。
           </p>
         </div>
 
@@ -638,23 +872,23 @@
         <!-- Quick Category Examples -->
         <div class="flex flex-wrap items-center gap-1.5 pt-1 text-xs">
           <span class="text-[var(--muted-foreground)]">快速测试不同新品词：</span>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer font-medium"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer font-medium"
             data-query="8×5 pre cut lace with drawstring cap">8×5 pre cut lace with drawstring cap</button>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="water wave, left c part, 8x5 pre cut lace, drawstring cap">水波纹左C分缝 8×5 抽绳</button>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="water wave, left c part, bob wig, 8x5 pre cut hd lace, drawstring cap, pre bleached knots, 220% density, 12-18 inch">水波纹左C分缝 Bob 8×5 满配</button>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="short bob wig, straight, 13x4 hd lace, glueless, 12 inch">经典短波波 Bob</button>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="body wave, honey blonde highlight, 8×5 pre cut lace, drawstring cap, 24 inch">蜂蜜金大波浪 8×5 抽绳</button>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="half wig, burmese curly, glueless, drawstring, 22 inch">缅甸卷抽绳半头套</button>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="water wave, black cherry, 7x5 hd lace, glueless, 220% density">黑樱桃水波纹 7×5</button>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="boho braids wig, knotless, 13x4 hd lace, 30 inch">30寸波西米亚脏辫</button>
-          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="4c edges, kinky straight, 8x5 hd lace, glueless">（可选）4C Edges 爆款</button>
         </div>
 
@@ -668,7 +902,7 @@
       </div>
 
       <!-- Empty State -->
-      <div id="empty-state-box" class="hidden bg-[var(--card)] border border-[var(--border)] rounded-xl p-10 text-center space-y-3">
+      <div id="empty-state-box" class="hidden surface-card rounded-xl p-10 text-center space-y-3">
         <div class="text-base font-semibold">在上方输入框敲入几个新品关键词，立刻生成高搜索量标题</div>
         <p class="text-xs text-[var(--muted-foreground)] max-w-xl mx-auto leading-relaxed">
           支持任意英文或中文词汇，例如 <code class="font-mono text-[var(--foreground)]">8×5 pre cut lace with drawstring cap</code>、<code class="font-mono text-[var(--foreground)]">水波纹, 24寸, 巧克力棕, 13x6蕾丝, 免胶</code>，系统会结合 US Google 搜索量与黑人女性搜索习惯直接输出 5 套可上架标题与独立 Shopify Page Title。
@@ -679,98 +913,100 @@
       <div id="results-wrapper" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
         <!-- Left / Main Column: 5 Ready-to-Apply Title Cards (8 cols) -->
-        <div class="lg:col-span-8 space-y-4 min-w-0">
-          <div id="generated-results" class="space-y-4"></div>
+        <div class="lg:col-span-8 space-y-5 min-w-0">
+          <div id="generated-results" class="space-y-5"></div>
         </div>
 
-        <!-- Right Sidebar: Live SERP Preview + Editable Shopify Search Engine Listing + Diagnostics (4 cols) -->
+        <!-- Right Sidebar: Live SERP Preview + Editable Shopify Search Engine Listing + Quiet Diagnostics (4 cols) -->
         <div class="lg:col-span-4 space-y-4 lg:sticky lg:top-28 min-w-0">
 
-          <!-- Live SERP Preview -->
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <!-- Live SERP Preview (Crisp Google White Card) -->
+          <div class="surface-card rounded-xl p-4 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <h3 class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Google 搜索结果实时预览</h3>
-                <p id="serp-active-label" class="text-xs text-[var(--muted-foreground)] mt-0.5">当前预览：方案 1 的 Page Title</p>
+                <h3 class="text-xs font-bold uppercase tracking-wider text-[var(--foreground)]">Google 搜索结果实时预览</h3>
+                <p id="serp-active-label" class="text-xs text-[var(--muted-foreground)] mt-0.5">当前预览：方案 01 的 Page Title</p>
               </div>
               <div class="flex items-center gap-1 bg-[var(--background)] border border-[var(--border)] rounded-lg p-0.5 text-xs">
-                <button id="serp-desktop" type="button" class="px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium cursor-pointer">桌面</button>
+                <button id="serp-desktop" type="button" class="px-2 py-0.5 rounded-md bg-[var(--card)] text-[var(--foreground)] font-semibold cursor-pointer">桌面</button>
                 <button id="serp-mobile" type="button" class="px-2 py-0.5 rounded-md text-[var(--muted-foreground)] cursor-pointer">手机</button>
               </div>
             </div>
-            <div id="serp-preview-body" class="rounded-lg bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5"></div>
+            <div id="serp-preview-body" class="rounded-lg bg-[var(--card)] border border-[var(--card-border)] p-3.5 space-y-1.5"></div>
           </div>
 
-          <!-- Interactive Shopify Search Engine Listing Editor -->
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
-            <div class="flex items-center justify-between gap-2">
+          <!-- Interactive Shopify Search Engine Listing Editor (Cohesive Cobalt Header) -->
+          <div class="sidebar-editor-card">
+            <div class="sidebar-editor-head">
               <div class="flex items-center gap-2 min-w-0">
-                <span class="w-2 h-2 rounded-full bg-[var(--primary)] shrink-0"></span>
-                <h3 class="text-sm font-semibold truncate">Shopify 搜索引擎列表实时润色</h3>
+                <span class="zone-tag zone-tag-shopify shrink-0">Shopify</span>
+                <h3 class="text-sm font-bold text-[var(--foreground)] truncate">搜索引擎列表实时润色</h3>
               </div>
               <button id="btn-editor-reset" type="button" class="mini-action-btn shrink-0" title="恢复为系统推荐的 Page Title 与 Meta">还原推荐</button>
             </div>
 
-            <!-- Editable Page Title (<=70) -->
-            <div class="space-y-1.5">
-              <div class="flex items-center justify-between gap-2 text-xs">
-                <label for="editor-page-title" class="font-semibold text-[var(--foreground)]">Page title</label>
-                <div class="flex items-center gap-1.5">
-                  <div class="char-meter"><div id="editor-pt-bar" class="char-meter-fill" style="width:0%"></div></div>
-                  <span id="editor-pt-count" class="status-pill status-ok">0/70</span>
-                  <button id="btn-editor-copy-pt" type="button" class="mini-action-btn">复制</button>
+            <div class="p-4 space-y-3">
+              <!-- Editable Page Title (<=70) -->
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <label for="editor-page-title" class="font-bold text-[var(--foreground)]">Page title</label>
+                  <div class="flex items-center gap-1.5">
+                    <div class="char-meter"><div id="editor-pt-bar" class="char-meter-fill" style="width:0%"></div></div>
+                    <span id="editor-pt-count" class="status-pill status-ok">0/70</span>
+                    <button id="btn-editor-copy-pt" type="button" class="mini-action-primary">复制</button>
+                  </div>
+                </div>
+                <textarea id="editor-page-title" rows="2" class="shopify-editor-field font-medium" placeholder="Shopify Page title（严格 ≤70 字符）"></textarea>
+              </div>
+
+              <!-- Editable Meta Description (<=160) -->
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <label for="editor-meta-desc" class="font-bold text-[var(--foreground)]">Meta description</label>
+                  <div class="flex items-center gap-1.5">
+                    <div class="char-meter"><div id="editor-meta-bar" class="char-meter-fill" style="width:0%"></div></div>
+                    <span id="editor-meta-count" class="status-pill status-ok">0/160</span>
+                    <button id="btn-editor-cycle-meta" type="button" class="mini-action-btn" title="切换另一句润色好的 Meta 描述">换一句</button>
+                    <button id="btn-editor-copy-meta" type="button" class="mini-action-btn">复制</button>
+                  </div>
+                </div>
+                <textarea id="editor-meta-desc" rows="3" class="shopify-editor-field" placeholder="Shopify Meta description（严格 ≤160 字符）"></textarea>
+              </div>
+
+              <!-- Editable URL Handle -->
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <label for="editor-url-slug" class="font-semibold text-[var(--muted-foreground)]">URL handle</label>
+                  <button id="btn-editor-copy-slug" type="button" class="mini-action-btn">复制</button>
+                </div>
+                <div class="shopify-slug-wrap">
+                  <span class="shopify-slug-prefix">products/</span>
+                  <input id="editor-url-slug" type="text" class="shopify-slug-input" />
                 </div>
               </div>
-              <textarea id="editor-page-title" rows="2" class="shopify-editor-field" placeholder="Shopify Page title（严格 ≤70 字符）"></textarea>
-            </div>
 
-            <!-- Editable Meta Description (<=160) -->
-            <div class="space-y-1.5">
-              <div class="flex items-center justify-between gap-2 text-xs">
-                <label for="editor-meta-desc" class="font-semibold text-[var(--foreground)]">Meta description</label>
-                <div class="flex items-center gap-1.5">
-                  <div class="char-meter"><div id="editor-meta-bar" class="char-meter-fill" style="width:0%"></div></div>
-                  <span id="editor-meta-count" class="status-pill status-ok">0/160</span>
-                  <button id="btn-editor-cycle-meta" type="button" class="mini-action-btn" title="切换另一句润色好的 Meta 描述">换一句</button>
-                  <button id="btn-editor-copy-meta" type="button" class="mini-action-btn">复制</button>
-                </div>
-              </div>
-              <textarea id="editor-meta-desc" rows="3" class="shopify-editor-field" placeholder="Shopify Meta description（严格 ≤160 字符）"></textarea>
+              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+                在此手动微调任意字词，上方 Google 预览与对应方案卡片实时联动。
+              </p>
             </div>
-
-            <!-- Editable URL Handle -->
-            <div class="space-y-1.5">
-              <div class="flex items-center justify-between gap-2 text-xs">
-                <label for="editor-url-slug" class="font-semibold text-[var(--foreground)]">URL handle</label>
-                <button id="btn-editor-copy-slug" type="button" class="mini-action-btn">复制</button>
-              </div>
-              <div class="shopify-slug-wrap">
-                <span class="shopify-slug-prefix">products/</span>
-                <input id="editor-url-slug" type="text" class="shopify-slug-input" />
-              </div>
-            </div>
-
-            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-              在此手动微调任意字词，上方 Google 预览与字数条实时联动，确认无超限后再复制贴入 Shopify。
-            </p>
           </div>
 
-          <!-- High-Volume Keyword Upgrade & Black Women Search Diagnostics -->
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <!-- High-Volume Keyword Upgrade & Black Women Search Diagnostics (Quiet Supporting Card) -->
+          <div class="surface-card-quiet rounded-xl p-4 space-y-3">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-[var(--success)]"></span>
-              <h3 class="text-sm font-semibold">谷歌搜索量 &amp; 黑人女性搜法诊断</h3>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">谷歌搜索量 &amp; 黑人女性搜法诊断</h3>
             </div>
-            <div id="total-pool-vol" class="text-xs font-mono font-semibold px-3 py-2 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+            <div id="total-pool-vol" class="text-xs font-mono font-bold px-3 py-2 rounded-lg bg-[var(--card)] border border-[var(--card-border)] text-[var(--foreground)]">
               最高单标题覆盖月搜索量：--
             </div>
             <div id="upgrade-insights" class="space-y-2.5 text-xs text-[var(--muted-foreground)] leading-relaxed"></div>
           </div>
 
-          <!-- Matched Keywords Breakdown -->
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <!-- Matched Keywords Breakdown (Quiet Supporting Card) -->
+          <div class="surface-card-quiet rounded-xl p-4 space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="text-sm font-semibold">本新品命中的 Google 高搜词</h3>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">本新品命中的 Google 高搜词</h3>
               <span class="text-xs text-[var(--muted-foreground)]">点击看 PK</span>
             </div>
             <div id="input-matched-kpis" class="space-y-2 text-xs"></div>
@@ -2624,120 +2860,145 @@
       renderSerpPreview();
       renderShopifyEditor();
 
+      const STRATEGY_META = {
+        luvme:    { num: "01", roleCls: "role-cobalt",  sub: "仿 Luvme 极简公式 · 适合极简高点击商品页与自然搜索" },
+        unice:    { num: "02", roleCls: "role-gold",    sub: "仿 UNice 品牌公式 · 最适合 Shopify 商品页 H1 + 独立 Page Title", recommended: true },
+        nadula:   { num: "03", roleCls: "role-emerald", sub: "仿 Nadula / Hermosa · 覆盖最多黑人女性高频同义词" },
+        shopping: { num: "04", roleCls: "role-rose",    sub: "适合 Google Shopping 信息流广告 & TikTok Shop 卡片" },
+        amazon:   { num: "05", roleCls: "role-indigo",  sub: "显式融入 Wigs for Black Women · 适合 Amazon 与精准长尾" }
+      };
+
       document.getElementById("generated-results").innerHTML = state.generatedTitles.map((item, idx) => {
         const isSelected = idx === state.activeSerpIdx;
         const isSaved = state.savedTitles.some(s => s.title === item.title);
+        const meta = STRATEGY_META[item.id] || { num: `0${idx + 1}`, roleCls: "role-cobalt", sub: "" };
         const eff = getEffectiveListing(item);
         const ptMeter = getCharMeterState(eff.pageTitle.length, 70, state.pageTitleLimit, 25);
         const metaMeter = getCharMeterState(eff.metaDesc.length, 160, 160, 85);
 
+        const scoreCls = item.score >= 85 ? "score-high" : item.score >= 74 ? "score-mid" : "score-low";
         const h1LenBadge = item.len <= 70
           ? { text: `${item.len} 字符 · 精简零截断`, cls: "status-ok" }
           : item.len <= 130
-          ? { text: `${item.len} 字符 · 商品页 H1 黄金长尾`, cls: "status-info" }
+          ? { text: `${item.len} 字符 · H1 黄金长尾`, cls: "status-info" }
           : { text: `${item.len} 字符 · 满配长尾 / Shopping`, cls: "status-warn" };
 
+        const cleanStrategyName = item.strategy.replace(/（.*?）/g, "").trim();
+
         return `
-          <article data-card-id="${escapeHtml(item.id)}" class="title-result-card bg-[var(--card)] border ${isSelected ? "border-[var(--primary)] is-selected" : "border-[var(--border)]"} rounded-xl p-4 sm:p-5 space-y-3.5 transition">
-            <!-- Header Row -->
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="text-sm font-semibold">${escapeHtml(item.strategy)}</span>
-                <span class="px-2 py-0.5 text-xs rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">${escapeHtml(item.badge)}</span>
+          <article data-card-id="${escapeHtml(item.id)}" class="title-result-card ${meta.recommended ? "is-recommended" : ""} ${isSelected ? "is-selected" : ""}">
+            <!-- Distinct Full-Width Card Header Strip -->
+            <div class="card-head-bar cursor-pointer select-serp-trigger" data-idx="${idx}">
+              <div class="flex items-start gap-3 min-w-0">
+                <span class="strategy-num ${meta.recommended || isSelected ? "is-heavy" : ""}">${meta.num}</span>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="strategy-title">${escapeHtml(cleanStrategyName)}</h3>
+                    <span class="role-pill ${meta.roleCls}">${escapeHtml(item.badge)}</span>
+                  </div>
+                  <div class="strategy-sub">${escapeHtml(meta.sub)}</div>
+                </div>
               </div>
-              <div class="flex items-center gap-2 text-xs font-mono">
-                <span class="px-2 py-0.5 rounded-md bg-[var(--background)] border border-[var(--border)] font-semibold">SEO ${item.score}分</span>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="reach-kpi-pill" title="预估覆盖月搜索量">月搜 ${formatNum(item.estReach)}</span>
+                <span class="seo-score-pill ${scoreCls}">SEO ${item.score}分</span>
               </div>
             </div>
 
-            <!-- Zone 1: Product Title (Storefront H1 — Independent from 70-char Page Title) -->
-            <div class="h1-title-box space-y-1.5 cursor-pointer select-serp-trigger" data-idx="${idx}">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="field-kicker">
-                  <span class="field-kicker-dot"></span>
-                  <span>产品标题 · Product Title (商品页 H1 / 不受 70 字限制)</span>
-                </span>
-                <span class="status-pill ${h1LenBadge.cls}">${h1LenBadge.text}</span>
-              </div>
-              <div class="text-sm sm:text-base font-semibold leading-snug text-[var(--foreground)] break-words">${escapeHtml(item.title)}</div>
-            </div>
-
-            <!-- Zone 2: Shopify Search Engine Listing (Page Title <=70, Meta <=160, URL Handle) -->
-            <div class="seo-listing-panel cursor-pointer select-serp-trigger" data-idx="${idx}">
-              <div class="seo-listing-header">
-                <span class="text-xs font-semibold text-[var(--foreground)]">Shopify 搜索引擎列表 · Search engine listing</span>
-                <span class="text-xs text-[var(--muted-foreground)]">${eff.isCustomized ? "已手动润色 · 点击可在右侧继续精修" : "独立控字 · 直接复制填 Shopify 后台"}</span>
-              </div>
-
-              <!-- Page Title (<=70) -->
-              <div class="seo-field-row space-y-1">
+            <!-- Card Body -->
+            <div class="card-body-wrap space-y-3.5">
+              <!-- Focal Zone 1: Product Title (Obsidian H1 Anchor) -->
+              <div class="h1-title-box space-y-2 cursor-pointer select-serp-trigger" data-idx="${idx}">
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span class="text-xs font-semibold text-[var(--foreground)]">Page title <span class="font-normal text-[var(--muted-foreground)]">（Shopify 上限 70 字）</span></span>
-                  <div class="flex items-center gap-1.5">
-                    <div class="char-meter"><div class="card-pt-bar char-meter-fill" style="width:${ptMeter.pct}%; background-color:${ptMeter.barColor};"></div></div>
-                    <span class="card-pt-pill status-pill ${ptMeter.pillCls}">${eff.pageTitle.length}/70</span>
+                  <div class="flex items-center gap-2">
+                    <span class="zone-tag zone-tag-h1">H1 产品标题</span>
+                    <span class="text-xs text-[var(--muted-foreground)]">Product Title · 商品页主展示（不受 70 字限制）</span>
+                  </div>
+                  <span class="status-pill ${h1LenBadge.cls}">${h1LenBadge.text}</span>
+                </div>
+                <div class="h1-title-text break-words">${escapeHtml(item.title)}</div>
+              </div>
+
+              <!-- Focal Zone 2: Shopify Search Engine Listing (Cool Cobalt Family) -->
+              <div class="seo-listing-panel cursor-pointer select-serp-trigger" data-idx="${idx}">
+                <div class="seo-listing-header">
+                  <div class="flex items-center gap-2">
+                    <span class="zone-tag zone-tag-shopify">Shopify Search engine listing</span>
+                    <span class="text-xs font-medium" style="color:var(--shopify-ink);">搜索引擎列表</span>
+                  </div>
+                  <span class="text-xs text-[var(--muted-foreground)]">${eff.isCustomized ? "已手动润色 · 可在右侧继续微调" : "独立控字 · 填后台绝不截断"}</span>
+                </div>
+
+                <!-- Page Title (<=70) -->
+                <div class="seo-field-row space-y-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-xs font-bold text-[var(--foreground)]">Page title <span class="font-normal text-[var(--muted-foreground)]">（上限 70 字）</span></span>
+                    <div class="flex items-center gap-1.5">
+                      <div class="char-meter"><div class="card-pt-bar char-meter-fill" style="width:${ptMeter.pct}%; background-color:${ptMeter.barColor};"></div></div>
+                      <span class="card-pt-pill status-pill ${ptMeter.pillCls}">${eff.pageTitle.length}/70</span>
+                    </div>
+                  </div>
+                  <div class="card-pt-text page-title-value break-words">${escapeHtml(eff.pageTitle)}</div>
+                </div>
+
+                <!-- Meta Description (<=160) -->
+                <div class="seo-field-row space-y-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-xs font-semibold text-[var(--foreground)]">Meta description <span class="font-normal text-[var(--muted-foreground)]">（上限 160 字）</span></span>
+                    <div class="flex items-center gap-1.5">
+                      <div class="char-meter"><div class="card-meta-bar char-meter-fill" style="width:${metaMeter.pct}%; background-color:${metaMeter.barColor};"></div></div>
+                      <span class="card-meta-pill status-pill ${metaMeter.pillCls}">${eff.metaDesc.length}/160</span>
+                    </div>
+                  </div>
+                  <div class="card-meta-text meta-desc-value break-words">${escapeHtml(eff.metaDesc)}</div>
+                </div>
+
+                <!-- URL Handle (Quiet Light Weight) -->
+                <div class="seo-field-row">
+                  <div class="url-handle-value font-mono break-all">
+                    <span class="font-semibold text-[var(--muted-foreground)]">URL handle：</span>products/<span class="card-slug-text">${escapeHtml(eff.slug)}</span>
                   </div>
                 </div>
-                <div class="card-pt-text text-sm font-medium text-[var(--link)] leading-snug break-words">${escapeHtml(eff.pageTitle)}</div>
               </div>
 
-              <!-- Meta Description (<=160) -->
-              <div class="seo-field-row space-y-1">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span class="text-xs font-semibold text-[var(--foreground)]">Meta description <span class="font-normal text-[var(--muted-foreground)]">（Shopify 上限 160 字）</span></span>
-                  <div class="flex items-center gap-1.5">
-                    <div class="char-meter"><div class="card-meta-bar char-meter-fill" style="width:${metaMeter.pct}%; background-color:${metaMeter.barColor};"></div></div>
-                    <span class="card-meta-pill status-pill ${metaMeter.pillCls}">${eff.metaDesc.length}/160</span>
-                  </div>
+              <!-- Quiet Supporting Metadata: Matched Keywords -->
+              <div class="space-y-1.5 pt-0.5">
+                <div class="text-xs text-[var(--muted-foreground)]">
+                  命中高搜词（预估月搜 <span class="font-mono font-semibold text-[var(--foreground)]">${formatExact(item.estReach)}</span>）：
                 </div>
-                <div class="card-meta-text text-xs text-[var(--muted-foreground)] leading-relaxed break-words">${escapeHtml(eff.metaDesc)}</div>
-              </div>
-
-              <!-- URL Handle -->
-              <div class="seo-field-row">
-                <div class="text-xs text-[var(--muted-foreground)] font-mono break-all">
-                  <span class="font-semibold text-[var(--foreground)]">URL handle：</span>products/<span class="card-slug-text">${escapeHtml(eff.slug)}</span>
+                <div class="flex flex-wrap gap-1.5">
+                  ${item.topUnique.slice(0, 7).map(m => `
+                    <button type="button" class="inspect-kw-pill kw-ghost-pill"
+                      data-kw="${escapeHtml(m.kw)}" title="点击查看搜索量与 PK 对比">
+                      <span>${escapeHtml(m.kw)}</span>
+                      <span class="font-mono opacity-75">${formatNum(m.vol)}</span>
+                      ${m.matchType === "exact" ? `<span class="text-[var(--success)]">●</span>` : ""}
+                    </button>
+                  `).join("")}
                 </div>
               </div>
-            </div>
 
-            <!-- Matched High-Volume Keywords -->
-            <div class="space-y-1.5">
-              <div class="text-xs text-[var(--muted-foreground)]">
-                命中的 Google 高搜索量词（预估覆盖月搜 <strong class="text-[var(--foreground)] font-mono">${formatExact(item.estReach)}</strong>）：
+              <!-- Quiet Rationale -->
+              <div class="rationale-note">
+                <span class="font-semibold text-[var(--foreground)]">命名逻辑：</span>${escapeHtml(item.why)}
               </div>
-              <div class="flex flex-wrap gap-1.5">
-                ${item.topUnique.slice(0, 7).map(m => `
-                  <button type="button" class="inspect-kw-pill px-2 py-0.5 rounded-md text-xs border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer inline-flex items-center gap-1"
-                    data-kw="${escapeHtml(m.kw)}" title="点击查看搜索量与 PK 对比">
-                    <span>${escapeHtml(m.kw)}</span>
-                    <span class="font-mono text-[var(--muted-foreground)]">${formatNum(m.vol)}</span>
-                    ${m.matchType === "exact" ? `<span class="text-[var(--success)]">●</span>` : ""}
+
+              <!-- Tiered Action Buttons (Heavy Primary Obsidian + Heavy Secondary Cobalt + Quiet Outlines) -->
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" class="btn-copy-title btn-h1-copy px-3.5 py-1.5 rounded-lg text-xs transition cursor-pointer" data-idx="${idx}">复制产品标题</button>
+                  <button type="button" class="btn-copy-page-title btn-page-title-copy px-3.5 py-1.5 rounded-lg text-xs transition cursor-pointer" data-idx="${idx}">复制 Page Title</button>
+                  <button type="button" class="btn-copy-meta btn-subtle-action px-3 py-1.5 rounded-lg text-xs transition cursor-pointer" data-idx="${idx}">复制 Meta</button>
+                  <button type="button" class="btn-copy-url btn-subtle-action px-3 py-1.5 rounded-lg text-xs transition cursor-pointer" data-idx="${idx}">复制 URL</button>
+                  <button type="button" class="btn-copy-kit btn-subtle-action px-3 py-1.5 rounded-lg text-xs transition cursor-pointer" data-idx="${idx}">复制整包</button>
+                  <button type="button" class="btn-save-title btn-subtle-action px-3 py-1.5 rounded-lg text-xs transition cursor-pointer" data-idx="${idx}">
+                    ${isSaved ? "★ 已收藏" : "☆ 收藏"}
                   </button>
-                `).join("")}
-              </div>
-            </div>
-
-            <!-- Rationale -->
-            <div class="text-xs text-[var(--muted-foreground)] leading-relaxed border-t border-[var(--card-border)] pt-2.5">
-              <strong class="text-[var(--foreground)]">命名逻辑：</strong>${escapeHtml(item.why)}
-            </div>
-
-            <!-- Action Buttons (Clearly Separated Product Title vs Page Title vs Meta) -->
-            <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
-              <div class="flex flex-wrap items-center gap-2">
-                <button type="button" class="btn-copy-title px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium hover:opacity-95 cursor-pointer" data-idx="${idx}">复制产品标题</button>
-                <button type="button" class="btn-copy-page-title btn-page-title-copy px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer" data-idx="${idx}">复制 Page Title</button>
-                <button type="button" class="btn-copy-meta px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制 Meta 描述</button>
-                <button type="button" class="btn-copy-url px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制 URL</button>
-                <button type="button" class="btn-copy-kit px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制完整 SEO 包</button>
-                <button type="button" class="btn-save-title px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">
-                  ${isSaved ? "★ 已收藏" : "☆ 收藏备选"}
+                </div>
+                <button type="button" class="select-serp-trigger text-xs font-medium ${isSelected ? "text-[var(--foreground)]" : "text-[var(--link)] hover:underline"} cursor-pointer" data-idx="${idx}">
+                  ${isSelected ? "● 正在右侧精修" : "在右侧预览 / 微调 →"}
                 </button>
               </div>
-              <button type="button" class="select-serp-trigger text-xs text-[var(--link)] hover:underline cursor-pointer" data-idx="${idx}">
-                ${isSelected ? "● 正在右侧预览与精修" : "在右侧预览 / 微调"}
-              </button>
             </div>
           </article>
         `;
@@ -2804,7 +3065,8 @@
       const eff = getEffectiveListing(item);
       const activeIdxLabel = document.getElementById("serp-active-label");
       if (activeIdxLabel) {
-        activeIdxLabel.textContent = `当前预览：方案 ${state.activeSerpIdx + 1} 的 Page Title（与 H1 分离）`;
+        const cleanName = item.strategy.replace(/（.*?）/g, "").trim();
+        activeIdxLabel.textContent = `方案 0${state.activeSerpIdx + 1} · ${cleanName}`;
       }
 
       const maxChars = state.serpMode === "desktop" ? 70 : 58;
@@ -2820,11 +3082,11 @@
       const metaOk = eff.metaDesc.length <= 160;
       let statusHtml = "";
       if (ptOk && metaOk) {
-        statusHtml = `<span class="text-[var(--success)]">✓ Page Title ${eff.pageTitle.length}/70 · Meta ${eff.metaDesc.length}/160，完美符合 Shopify 字数限制</span>`;
+        statusHtml = `<span class="text-[var(--success)] font-medium">✓ Page Title ${eff.pageTitle.length}/70 · Meta ${eff.metaDesc.length}/160，完美符合 Shopify 字数限制</span>`;
       } else if (!ptOk) {
-        statusHtml = `<span class="text-[var(--error)]">! Page Title 已超 Shopify 70 字上限（${eff.pageTitle.length}/70），请在下方精简 ${eff.pageTitle.length - 70} 个字符</span>`;
+        statusHtml = `<span class="text-[var(--error)] font-medium">! Page Title 已超 Shopify 70 字上限（${eff.pageTitle.length}/70），请在下方精简 ${eff.pageTitle.length - 70} 个字符</span>`;
       } else {
-        statusHtml = `<span class="text-[var(--error)]">! Meta Description 已超 Shopify 160 字上限（${eff.metaDesc.length}/160），请在下方精简 ${eff.metaDesc.length - 160} 个字符</span>`;
+        statusHtml = `<span class="text-[var(--error)] font-medium">! Meta Description 已超 Shopify 160 字上限（${eff.metaDesc.length}/160），请在下方精简 ${eff.metaDesc.length - 160} 个字符</span>`;
       }
 
       document.getElementById("serp-preview-body").innerHTML = `
@@ -2836,7 +3098,7 @@
             <span class="font-mono">${escapeHtml(domain)} › products › ${escapeHtml(eff.slug.slice(0, 30))}${eff.slug.length > 30 ? "..." : ""}</span>
           </div>
         </div>
-        <div class="text-sm sm:text-base font-medium text-[var(--link)] leading-snug break-words">${escapeHtml(truncated)}</div>
+        <div class="text-sm sm:text-base font-semibold text-[var(--link)] leading-snug break-words">${escapeHtml(truncated)}</div>
         <div class="text-xs text-[var(--muted-foreground)] leading-relaxed break-words">${escapeHtml(descPreview)}</div>
         <div class="pt-1 text-xs">${statusHtml}</div>
       `;
@@ -3618,13 +3880,13 @@
 
     document.getElementById("serp-desktop").addEventListener("click", () => {
       state.serpMode = "desktop";
-      document.getElementById("serp-desktop").className = "px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium cursor-pointer";
+      document.getElementById("serp-desktop").className = "px-2 py-0.5 rounded-md bg-[var(--card)] text-[var(--foreground)] font-semibold cursor-pointer";
       document.getElementById("serp-mobile").className = "px-2 py-0.5 rounded-md text-[var(--muted-foreground)] cursor-pointer";
       renderSerpPreview();
     });
     document.getElementById("serp-mobile").addEventListener("click", () => {
       state.serpMode = "mobile";
-      document.getElementById("serp-mobile").className = "px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium cursor-pointer";
+      document.getElementById("serp-mobile").className = "px-2 py-0.5 rounded-md bg-[var(--card)] text-[var(--foreground)] font-semibold cursor-pointer";
       document.getElementById("serp-desktop").className = "px-2 py-0.5 rounded-md text-[var(--muted-foreground)] cursor-pointer";
       renderSerpPreview();
     });
