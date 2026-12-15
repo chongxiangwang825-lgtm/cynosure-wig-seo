@@ -280,6 +280,169 @@
     .bar-fill { transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
     .fade-in { animation: fadeIn 0.2s ease-out; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* v2.2 Dual-Title & Shopify Search Engine Listing Polish */
+    .title-result-card {
+      box-shadow: 0 1px 2px rgba(27, 24, 21, 0.04);
+    }
+    .title-result-card:hover {
+      box-shadow: 0 4px 14px rgba(27, 24, 21, 0.06);
+    }
+    .title-result-card.is-selected {
+      box-shadow: 0 0 0 1px var(--primary), 0 6px 18px rgba(27, 24, 21, 0.08);
+    }
+    .page-title-bar {
+      background: linear-gradient(180deg, #faf8f4 0%, #f5f0e8 100%);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 0.65rem 0.875rem;
+    }
+    .h1-title-box {
+      background-color: var(--background);
+      border: 1px solid var(--card-border);
+      border-radius: 0.625rem;
+      padding: 0.75rem 0.875rem;
+    }
+    .seo-listing-panel {
+      background-color: #fbfaf7;
+      border: 1px solid var(--border);
+      border-radius: 0.625rem;
+      overflow: hidden;
+    }
+    .seo-listing-header {
+      background-color: #f3eee6;
+      border-bottom: 1px solid var(--card-border);
+      padding: 0.45rem 0.875rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .seo-field-row {
+      padding: 0.65rem 0.875rem;
+    }
+    .seo-field-row + .seo-field-row {
+      border-top: 1px dashed var(--card-border);
+    }
+    .field-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--muted-foreground);
+    }
+    .field-kicker-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background-color: var(--primary);
+      display: inline-block;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.125rem 0.45rem;
+      border-radius: 9999px;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      line-height: 1.25;
+    }
+    .status-ok { background-color: #ecfdf3; color: #15803d; border: 1px solid #bbf7d0; }
+    .status-info { background-color: #eff6ff; color: #0f56b3; border: 1px solid #bfdbfe; }
+    .status-warn { background-color: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
+    .status-err { background-color: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+    .char-meter {
+      width: 4.25rem;
+      height: 0.3rem;
+      border-radius: 9999px;
+      background-color: #e7dfd3;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .char-meter-fill {
+      height: 100%;
+      border-radius: 9999px;
+      transition: width 0.25s ease, background-color 0.2s ease;
+    }
+    .btn-page-title-copy {
+      background-color: #eef4fc;
+      color: #0f56b3;
+      border: 1px solid #bfd7f7;
+    }
+    .btn-page-title-copy:hover {
+      background-color: #e1ecfa;
+      border-color: #8cb8f0;
+    }
+    .shopify-editor-field {
+      width: 100%;
+      border: 1px solid var(--border);
+      background-color: #ffffff;
+      border-radius: 0.5rem;
+      padding: 0.5rem 0.65rem;
+      font-size: 0.8125rem;
+      line-height: 1.45;
+      color: var(--foreground);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .shopify-editor-field:focus {
+      outline: none;
+      border-color: var(--link);
+      box-shadow: 0 0 0 2px rgba(15, 86, 179, 0.16);
+    }
+    .shopify-editor-field.is-over {
+      border-color: var(--error);
+      box-shadow: 0 0 0 2px rgba(185, 28, 28, 0.14);
+    }
+    .shopify-slug-wrap {
+      display: flex;
+      align-items: center;
+      border: 1px solid var(--border);
+      background-color: #ffffff;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .shopify-slug-wrap:focus-within {
+      border-color: var(--link);
+      box-shadow: 0 0 0 2px rgba(15, 86, 179, 0.16);
+    }
+    .shopify-slug-prefix {
+      padding: 0.45rem 0.5rem 0.45rem 0.65rem;
+      font-size: 0.75rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--muted-foreground);
+      background-color: #f6f3ee;
+      border-right: 1px solid var(--card-border);
+      user-select: none;
+      flex-shrink: 0;
+    }
+    .shopify-slug-input {
+      flex: 1;
+      min-width: 0;
+      padding: 0.45rem 0.6rem;
+      font-size: 0.75rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--foreground);
+      background: transparent;
+    }
+    .shopify-slug-input:focus { outline: none; }
+    .mini-action-btn {
+      padding: 0.2rem 0.5rem;
+      border-radius: 0.375rem;
+      font-size: 0.6875rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background-color: #ffffff;
+      color: var(--foreground);
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+    .mini-action-btn:hover { background-color: var(--secondary); }
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 min-h-screen">
@@ -294,10 +457,10 @@
           </div>
           <div class="min-w-0">
             <h1 class="text-base sm:text-lg font-semibold tracking-tight leading-tight truncate">
-              Cynosure WigSEO Studio <span class="px-1.5 py-0.5 text-xs font-mono rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] ml-1.5">v2.1</span> <span class="text-xs font-normal text-[var(--muted-foreground)] ml-1.5 hidden sm:inline">Shopify 70/160 精准适配 · 全品类假发 SEO 工作台</span>
+              Cynosure WigSEO Studio <span class="px-1.5 py-0.5 text-xs font-mono rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] ml-1.5">v2.2</span> <span class="text-xs font-normal text-[var(--muted-foreground)] ml-1.5 hidden sm:inline">商品标题 (H1) 与 Page Title (≤70字) 独立分离 · Meta (≤160字) 精修工作台</span>
             </h1>
             <p class="text-xs text-[var(--muted-foreground)] truncate">
-              结合 US Google 搜索量 · 黑人女性真实搜法 · UNice / Nadula / Luvme 头部公式 · 内置 203 词库
+              结合 US Google 搜索量 · 黑人女性真实搜法 · UNice / Nadula / Luvme 头部公式 · 内置 <span id="header-kw-count">202</span> 词库
             </p>
           </div>
         </div>
@@ -421,6 +584,51 @@
           </div>
         </div>
 
+        <!-- Dedicated Shopify Page Title & Meta Controls (Separate from Product Title H1) -->
+        <div class="page-title-bar space-y-2 text-xs">
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div class="inline-flex items-center gap-1.5 font-semibold text-[var(--foreground)] shrink-0">
+              <span class="field-kicker-dot"></span>
+              <span>Shopify 搜索引擎列表独立选项</span>
+              <span class="status-pill status-info">与产品标题分开</span>
+            </div>
+
+            <div class="flex items-center gap-1.5">
+              <span class="text-[var(--muted-foreground)]">Page Title 策略：</span>
+              <select id="select-page-title-mode"
+                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs text-[var(--foreground)]">
+                <option value="auto">按各方案风格智能配对（推荐 · 严格控字）</option>
+                <option value="luvme">Luvme 极简高点击（核心大词 | 卖点 - 品牌）</option>
+                <option value="brand_first">品牌前置精简版（品牌 + 核心大词 + Wig）</option>
+                <option value="no_brand">去品牌纯高搜版（70字全留给搜索大词）</option>
+              </select>
+            </div>
+
+            <div class="flex items-center gap-1.5">
+              <span class="text-[var(--muted-foreground)]">Page Title 字数上限：</span>
+              <select id="select-page-title-limit"
+                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs text-[var(--foreground)] font-mono">
+                <option value="70">≤ 70 字符（Shopify 硬上限）</option>
+                <option value="65">≤ 65 字符（均衡推荐）</option>
+                <option value="60">≤ 60 字符（Google 零截断）</option>
+              </select>
+            </div>
+
+            <div class="flex items-center gap-1.5">
+              <span class="text-[var(--muted-foreground)]">Meta 描述润色风格：</span>
+              <select id="select-meta-style"
+                class="rounded-lg border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-xs text-[var(--foreground)]">
+                <option value="conversion">高转化种草型（≤160字）</option>
+                <option value="benefit">痛点融肤卖点型（≤160字）</option>
+                <option value="concise">极简干货规格型（≤160字）</option>
+              </select>
+            </div>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+            产品标题（H1）可写全词抢占站内与长尾流量；<strong>Page Title（≤70字）</strong>与 <strong>Meta Description（≤160字）</strong>独立精简润色，直接复制填入 Shopify 底部 <em>Search engine listing</em>，绝不会出现单词截断。
+          </p>
+        </div>
+
         <!-- Parsed Active Tokens + Dynamic One-Click Add-ons -->
         <div class="space-y-2.5 pt-2 border-t border-[var(--card-border)]">
           <div id="parsed-slot-row" class="flex flex-wrap items-center gap-1.5 text-xs"></div>
@@ -433,7 +641,9 @@
           <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer font-medium"
             data-query="8×5 pre cut lace with drawstring cap">8×5 pre cut lace with drawstring cap</button>
           <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
-            data-query="water wave, left c part, bob wig, 8x5 pre cut hd lace, drawstring cap, pre bleached knots, 220% density, 12-18 inch">水波纹左C分缝 Bob 8×5</button>
+            data-query="water wave, left c part, 8x5 pre cut lace, drawstring cap">水波纹左C分缝 8×5 抽绳</button>
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+            data-query="water wave, left c part, bob wig, 8x5 pre cut hd lace, drawstring cap, pre bleached knots, 220% density, 12-18 inch">水波纹左C分缝 Bob 8×5 满配</button>
           <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="short bob wig, straight, 13x4 hd lace, glueless, 12 inch">经典短波波 Bob</button>
           <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
@@ -461,11 +671,11 @@
       <div id="empty-state-box" class="hidden bg-[var(--card)] border border-[var(--border)] rounded-xl p-10 text-center space-y-3">
         <div class="text-base font-semibold">在上方输入框敲入几个新品关键词，立刻生成高搜索量标题</div>
         <p class="text-xs text-[var(--muted-foreground)] max-w-xl mx-auto leading-relaxed">
-          支持任意英文或中文词汇，例如 <code class="font-mono text-[var(--foreground)]">8×5 pre cut lace with drawstring cap</code>、<code class="font-mono text-[var(--foreground)]">水波纹, 24寸, 巧克力棕, 13x6蕾丝, 免胶</code>，系统会结合 US Google 搜索量与黑人女性搜索习惯直接输出 5 套可上架标题。
+          支持任意英文或中文词汇，例如 <code class="font-mono text-[var(--foreground)]">8×5 pre cut lace with drawstring cap</code>、<code class="font-mono text-[var(--foreground)]">水波纹, 24寸, 巧克力棕, 13x6蕾丝, 免胶</code>，系统会结合 US Google 搜索量与黑人女性搜索习惯直接输出 5 套可上架标题与独立 Shopify Page Title。
         </p>
       </div>
 
-      <!-- RESULTS AREA: 5 Titles (Left 8 cols) + Live SERP & Black Women Search Insights (Right 4 cols) -->
+      <!-- RESULTS AREA: 5 Titles (Left 8 cols) + Live SERP & Shopify Listing Workbench (Right 4 cols) -->
       <div id="results-wrapper" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
         <!-- Left / Main Column: 5 Ready-to-Apply Title Cards (8 cols) -->
@@ -473,19 +683,76 @@
           <div id="generated-results" class="space-y-4"></div>
         </div>
 
-        <!-- Right Sidebar: Live SERP Preview + Black Women Search Habits Diagnostics (4 cols) -->
+        <!-- Right Sidebar: Live SERP Preview + Editable Shopify Search Engine Listing + Diagnostics (4 cols) -->
         <div class="lg:col-span-4 space-y-4 lg:sticky lg:top-28 min-w-0">
 
           <!-- Live SERP Preview -->
           <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Google 搜索结果实时预览</h3>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Google 搜索结果实时预览</h3>
+                <p id="serp-active-label" class="text-xs text-[var(--muted-foreground)] mt-0.5">当前预览：方案 1 的 Page Title</p>
+              </div>
               <div class="flex items-center gap-1 bg-[var(--background)] border border-[var(--border)] rounded-lg p-0.5 text-xs">
                 <button id="serp-desktop" type="button" class="px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium cursor-pointer">桌面</button>
                 <button id="serp-mobile" type="button" class="px-2 py-0.5 rounded-md text-[var(--muted-foreground)] cursor-pointer">手机</button>
               </div>
             </div>
             <div id="serp-preview-body" class="rounded-lg bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5"></div>
+          </div>
+
+          <!-- Interactive Shopify Search Engine Listing Editor -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="w-2 h-2 rounded-full bg-[var(--primary)] shrink-0"></span>
+                <h3 class="text-sm font-semibold truncate">Shopify 搜索引擎列表实时润色</h3>
+              </div>
+              <button id="btn-editor-reset" type="button" class="mini-action-btn shrink-0" title="恢复为系统推荐的 Page Title 与 Meta">还原推荐</button>
+            </div>
+
+            <!-- Editable Page Title (<=70) -->
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <label for="editor-page-title" class="font-semibold text-[var(--foreground)]">Page title</label>
+                <div class="flex items-center gap-1.5">
+                  <div class="char-meter"><div id="editor-pt-bar" class="char-meter-fill" style="width:0%"></div></div>
+                  <span id="editor-pt-count" class="status-pill status-ok">0/70</span>
+                  <button id="btn-editor-copy-pt" type="button" class="mini-action-btn">复制</button>
+                </div>
+              </div>
+              <textarea id="editor-page-title" rows="2" class="shopify-editor-field" placeholder="Shopify Page title（严格 ≤70 字符）"></textarea>
+            </div>
+
+            <!-- Editable Meta Description (<=160) -->
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <label for="editor-meta-desc" class="font-semibold text-[var(--foreground)]">Meta description</label>
+                <div class="flex items-center gap-1.5">
+                  <div class="char-meter"><div id="editor-meta-bar" class="char-meter-fill" style="width:0%"></div></div>
+                  <span id="editor-meta-count" class="status-pill status-ok">0/160</span>
+                  <button id="btn-editor-cycle-meta" type="button" class="mini-action-btn" title="切换另一句润色好的 Meta 描述">换一句</button>
+                  <button id="btn-editor-copy-meta" type="button" class="mini-action-btn">复制</button>
+                </div>
+              </div>
+              <textarea id="editor-meta-desc" rows="3" class="shopify-editor-field" placeholder="Shopify Meta description（严格 ≤160 字符）"></textarea>
+            </div>
+
+            <!-- Editable URL Handle -->
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <label for="editor-url-slug" class="font-semibold text-[var(--foreground)]">URL handle</label>
+                <button id="btn-editor-copy-slug" type="button" class="mini-action-btn">复制</button>
+              </div>
+              <div class="shopify-slug-wrap">
+                <span class="shopify-slug-prefix">products/</span>
+                <input id="editor-url-slug" type="text" class="shopify-slug-input" />
+              </div>
+            </div>
+
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+              在此手动微调任意字词，上方 Google 预览与字数条实时联动，确认无超限后再复制贴入 Shopify。
+            </p>
           </div>
 
           <!-- High-Volume Keyword Upgrade & Black Women Search Diagnostics -->
@@ -537,7 +804,7 @@
           </div>
           <select id="kw-cat-filter"
             class="rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2 text-xs sm:text-sm text-[var(--foreground)]">
-            <option value="all">全部分类 (202 词)</option>
+            <option id="kw-cat-all-opt" value="all">全部分类 (202 词)</option>
             <option value="glueless">免胶 / 预剪 / 抽绳 / 开箱即戴 (非裔最高增速)</option>
             <option value="lace">蕾丝 &amp; 网帽规格 (8x5 / 7x5 / 13x4 / 13x6 / Half)</option>
             <option value="bob">波波头 &amp; 短发 (Bob / Short / Pixie)</option>
@@ -1306,6 +1573,10 @@
       smartBoost: true,
       defaultMaterial: "100% Human Hair",
       series: "",
+      pageTitleMode: "auto",
+      pageTitleLimit: 70,
+      metaStyle: "conversion",
+      editorOverrides: {},
       drawerOpen: false,
       generatedTitles: [],
       activeSerpIdx: 0,
@@ -1622,27 +1893,49 @@
     }
 
     // =========================================================================
-    // 6. UNIVERSAL HIGH-CONVERTING TITLE ENGINE (Black Women Search + Top Brands)
+    // 6. UNIVERSAL HIGH-CONVERTING TITLE, PAGE TITLE & META ENGINE
     // =========================================================================
-    function generateSEOTitles() {
-      const raw = state.query.trim();
-      const emptyBox = document.getElementById("empty-state-box");
-      const resultsWrap = document.getElementById("results-wrapper");
+    function fitWithinCharLimit(candidates, maxLen = 70) {
+      const cleaned = Array.from(new Set(
+        candidates
+          .filter(Boolean)
+          .map(s => String(s).replace(/\s{2,}/g, " ").replace(/\s+([,.])/g, "$1").replace(/\s*\|\s*/g, " | ").trim())
+          .filter(Boolean)
+      ));
+      const hit = cleaned.find(c => c.length <= maxLen);
+      if (hit) return hit;
 
-      const slots = parseUserQuery(raw);
-      renderParsedRowAndAddons(slots);
+      const base = cleaned[cleaned.length - 1] || "";
+      if (base.length <= maxLen) return base;
 
-      if (!raw || (slots.badges.length === 0 && !raw.match(/[a-zA-Z0-9]/))) {
-        emptyBox.classList.remove("hidden");
-        resultsWrap.classList.add("hidden");
-        return;
-      }
-      emptyBox.classList.add("hidden");
-      resultsWrap.classList.remove("hidden");
+      // Strict whole-word boundary trim: NEVER slice a word in half (e.g. "Human Hair W")
+      let trimmed = base.slice(0, maxLen + 1);
+      const lastSpace = trimmed.lastIndexOf(" ");
+      if (lastSpace > 12) trimmed = trimmed.slice(0, lastSpace);
+      else trimmed = base.slice(0, maxLen);
 
-      const brand = state.includeBrand ? state.brand.trim() : "";
-      const series = state.series;
+      trimmed = trimmed
+        .replace(/[|\-–—,:;\/\s&]+$/, "")
+        .replace(/\b(with|and|for|of|to|in|on|the|a|an)$/i, "")
+        .replace(/[|\-–—,:;\/\s&]+$/, "")
+        .trim();
+      return trimmed;
+    }
 
+    function proseFormatFeature(phrase) {
+      if (!phrase) return "";
+      const stripped = phrase.replace(/^with\s+/i, "").trim();
+      return stripped.split(/\s+/).map(w => {
+        if (/^(HD|4C|3D|UV|C|V|U|1B|99J|613|360|\d+x\d+|\d+%|\d+-\d+)$/i.test(w)) {
+          return w.toUpperCase().replace("X", "x");
+        }
+        return w.toLowerCase();
+      }).join(" ");
+    }
+
+    function buildTitleContext(slots, opts = {}) {
+      const brand = opts.includeBrand && opts.brand ? opts.brand.trim() : "";
+      const series = opts.series || "";
       const style = slots.styles[0] || "";
       const styleNoWig = style.replace(/\s+Wigs?$/i, "").trim();
       const texture = slots.textures[0] || "";
@@ -1651,13 +1944,13 @@
       const color = slots.colors[0] || "";
       const lengthSpec = slots.lengths[0] || "";
       const density = slots.densities[0] || "";
-      const material = slots.materials[0] || state.defaultMaterial || "";
+      const material = slots.materials[0] || opts.defaultMaterial || "";
       const materialShort = material.replace(/^100%\s*/i, "").trim();
       const isSynthetic = /synthetic/i.test(material);
+      const isBraided = /braid/i.test(style) || /braid/i.test(texture);
 
-      // Explicit or smartly inferred Glueless (when user enters pre-cut lace / drawstring / half wig & smartBoost is ON)
       const explicitGlueless = slots.wears.some(w => /glueless/i.test(w));
-      const useGlueless = explicitGlueless || (state.smartBoost && slots.impliedGlueless);
+      const useGlueless = explicitGlueless || Boolean(opts.smartBoost && slots.impliedGlueless);
       const secondaryWear = slots.wears.find(w => !/glueless/i.test(w)) || series || "";
 
       const bangsFeature = slots.features.find(f => /bangs/i.test(f)) || "";
@@ -1667,18 +1960,10 @@
       const otherFeatures = slots.features.filter(f => f !== bangsFeature && f !== edgesFeature && f !== drawstringFeature && f !== preCutFeature);
       const customPhrase = slots.customs.join(" ");
 
-      // Combine lace + pre-cut cleanly (e.g. "8x5 Pre-Cut Lace" or "13x4 HD Lace Front")
       const fullLace = lace
         ? (preCutFeature && !/pre-cut/i.test(lace) ? `${lace} ${preCutFeature}` : lace)
         : preCutFeature;
 
-      // Did user enter style/texture/color/parting, or ONLY lace/cap specs (like "8×5 pre cut lace with drawstring cap")?
-      const hasBodyStyle = Boolean(edgesFeature || (color && color !== "Natural Black") || customPhrase || texture || parting || styleNoWig);
-
-      // Build Strategy 1: Luvme-Style Shopify Page Title (Strict <= 70 chars cap for Shopify Search engine listing)
-      const brandSuffix = brand ? ` - ${brand}` : "";
-      const drawShort = drawstringFeature ? drawstringFeature.replace(/^with\s+/i, "") : "";
-      const drawCompact = drawShort.replace(/\s+Cap$/i, "").trim();
       const laceCompact = fullLace
         .replace(/\bPre-Cut\s+HD\s+Lace\b/i, "HD Lace")
         .replace(/\bPre-Cut\s+Lace\b/i, "Lace")
@@ -1686,81 +1971,367 @@
         .replace(/\bLace\s+(Front|Frontal|Closure)\b/i, "Lace")
         .replace(/\s{2,}/g, " ").trim();
 
-      let luvmeLeft = "";
-      let luvmeLeftCompact = "";
-      const rightCandidates = [];
-
-      if (hasBodyStyle) {
-        const coreParts = [
-          edgesFeature,
-          color && color !== "Natural Black" ? color : "",
-          customPhrase,
-          texture && !styleNoWig.toLowerCase().includes(texture.toLowerCase()) ? texture : "",
-          parting,
-          styleNoWig
-        ];
-        const base = cleanTitleAssembly(coreParts);
-        luvmeLeft = cleanTitleAssembly([/\bwig$/i.test(base) ? base : `${base} Wig`, bangsFeature]);
-
-        const coreCompact = cleanTitleAssembly([
-          edgesFeature,
-          color && color !== "Natural Black" ? color : "",
-          texture && !styleNoWig.toLowerCase().includes(texture.toLowerCase()) ? texture : "",
-          styleNoWig
-        ]) || base;
-        luvmeLeftCompact = cleanTitleAssembly([/\bwig$/i.test(coreCompact) ? coreCompact : `${coreCompact} Wig`, bangsFeature]);
-
-        if (!fullLace && drawShort) {
-          rightCandidates.push(cleanTitleAssembly([useGlueless ? "Glueless" : "", drawShort, materialShort]));
-        }
-        rightCandidates.push(
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", fullLace, drawShort || materialShort]),
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", fullLace, drawCompact || materialShort]),
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", fullLace]),
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", laceCompact, drawCompact]),
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", laceCompact]),
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", drawCompact || materialShort]),
-          useGlueless ? "Glueless" : (laceCompact || materialShort)
-        );
-      } else {
-        // Pure lace/cap spec input like "8×5 pre cut lace with drawstring cap"
-        luvmeLeft = cleanTitleAssembly([fullLace || "HD Lace", "Wig", bangsFeature]);
-        luvmeLeftCompact = cleanTitleAssembly([laceCompact || "HD Lace", "Wig", bangsFeature]);
-        rightCandidates.push(
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", drawShort, materialShort]),
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", drawCompact, materialShort]),
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", drawShort]),
-          cleanTitleAssembly([useGlueless ? "Glueless" : "", materialShort]),
-          useGlueless ? "Glueless" : materialShort
-        );
-      }
-
-      const uniqRight = Array.from(new Set(rightCandidates.filter(Boolean)));
-      const luvmeCandidates = [];
-      for (const r of uniqRight) {
-        luvmeCandidates.push(`${luvmeLeft} | ${r}${brandSuffix}`.replace(/\s{2,}/g, " ").trim());
-      }
-      if (brandSuffix) {
-        for (const r of uniqRight) {
-          luvmeCandidates.push(`${luvmeLeft} | ${r}`.replace(/\s{2,}/g, " ").trim());
-        }
-      }
-      if (luvmeLeftCompact && luvmeLeftCompact !== luvmeLeft) {
-        for (const r of uniqRight) {
-          luvmeCandidates.push(`${luvmeLeftCompact} | ${r}${brandSuffix}`.replace(/\s{2,}/g, " ").trim());
-        }
-      }
-      luvmeCandidates.push(`${luvmeLeft}${brandSuffix}`.replace(/\s{2,}/g, " ").trim());
-      luvmeCandidates.push(luvmeLeft);
-
-      let luvmeTitle = luvmeCandidates.find(c => c.length <= 70) || luvmeCandidates[luvmeCandidates.length - 1];
-      if (luvmeTitle.length > 70) {
-        luvmeTitle = luvmeTitle.slice(0, 70).replace(/\s+\S*$/, "").replace(/[|\-,\s]+$/, "").trim();
-      }
-
+      const drawShort = drawstringFeature ? drawstringFeature.replace(/^with\s+/i, "") : "";
+      const drawCompact = drawShort.replace(/\s+Cap$/i, "").trim();
       const isAtomicStyle = /^(half wig|flip over half wig|headband wig|v part wig|u part wig)$/i.test(style);
+      const hasBodyStyle = Boolean(edgesFeature || (color && color !== "Natural Black") || customPhrase || texture || parting || styleNoWig);
 
-      // Build Strategy 2: UNice-Style Branded Storefront H1 Title (Clean, authoritative, native English)
+      return {
+        brand, series, style, styleNoWig, texture, parting, lace, color, lengthSpec,
+        density, material, materialShort, isSynthetic, isBraided,
+        useGlueless, secondaryWear, bangsFeature, edgesFeature, drawstringFeature,
+        preCutFeature, otherFeatures, customPhrase, fullLace, laceCompact,
+        drawShort, drawCompact, isAtomicStyle, hasBodyStyle
+      };
+    }
+
+    function buildStrategyPageTitle(strategyId, ctx, mode = "auto", maxLen = 70) {
+      const {
+        brand, style, styleNoWig, texture, parting, color, customPhrase,
+        materialShort, isSynthetic, useGlueless, bangsFeature, edgesFeature,
+        fullLace, laceCompact, drawShort, drawCompact, isAtomicStyle, hasBodyStyle
+      } = ctx;
+
+      const effectiveMode = mode === "auto" ? strategyId : mode;
+      const colorOpt = color && color !== "Natural Black" ? color : "";
+      const texOpt = texture && !styleNoWig.toLowerCase().includes(texture.toLowerCase()) ? texture : "";
+      const brandSuffix = brand ? ` - ${brand}` : "";
+      const gluelessTag = useGlueless ? "Glueless" : "";
+      const wigWord = isAtomicStyle ? "" : "Wig";
+      const styleToken = isAtomicStyle ? style : styleNoWig;
+
+      // Helper for Luvme-style (Core | Benefit - Brand)
+      function buildLuvmeCandidates(withBrand = true) {
+        const suf = withBrand ? brandSuffix : "";
+        let leftFull = "", leftCompact = "";
+        const rights = [];
+        if (hasBodyStyle) {
+          const baseFull = cleanTitleAssembly([edgesFeature, colorOpt, customPhrase, texOpt, parting, styleNoWig]);
+          leftFull = cleanTitleAssembly([/\bwig$/i.test(baseFull) ? baseFull : `${baseFull} Wig`, bangsFeature]);
+
+          const baseCompact = cleanTitleAssembly([edgesFeature, colorOpt, texOpt, styleNoWig]) || baseFull;
+          leftCompact = cleanTitleAssembly([/\bwig$/i.test(baseCompact) ? baseCompact : `${baseCompact} Wig`, bangsFeature]);
+
+          if (!fullLace && drawShort) {
+            rights.push(cleanTitleAssembly([gluelessTag, drawShort, materialShort]));
+          }
+          rights.push(
+            cleanTitleAssembly([gluelessTag, fullLace, drawShort || materialShort]),
+            cleanTitleAssembly([gluelessTag, fullLace, drawCompact || materialShort]),
+            cleanTitleAssembly([gluelessTag, fullLace]),
+            cleanTitleAssembly([gluelessTag, laceCompact, drawCompact]),
+            cleanTitleAssembly([gluelessTag, laceCompact, materialShort]),
+            cleanTitleAssembly([gluelessTag, laceCompact]),
+            cleanTitleAssembly([gluelessTag, drawCompact || materialShort]),
+            gluelessTag || laceCompact || materialShort
+          );
+        } else {
+          leftFull = cleanTitleAssembly([fullLace || "HD Lace", "Wig", bangsFeature]);
+          leftCompact = cleanTitleAssembly([laceCompact || "HD Lace", "Wig", bangsFeature]);
+          rights.push(
+            cleanTitleAssembly([gluelessTag, drawShort, materialShort]),
+            cleanTitleAssembly([gluelessTag, drawCompact, materialShort]),
+            cleanTitleAssembly([gluelessTag, drawShort]),
+            cleanTitleAssembly([gluelessTag, drawCompact]),
+            cleanTitleAssembly([gluelessTag, materialShort]),
+            gluelessTag || materialShort
+          );
+        }
+        const uniqR = Array.from(new Set(rights.filter(Boolean)));
+        const out = [];
+        for (const r of uniqR) out.push(`${leftFull} | ${r}${suf}`);
+        if (leftCompact && leftCompact !== leftFull) {
+          for (const r of uniqR) out.push(`${leftCompact} | ${r}${suf}`);
+        }
+        if (suf) {
+          for (const r of uniqR) out.push(`${leftFull} | ${r}`);
+          if (leftCompact && leftCompact !== leftFull) {
+            for (const r of uniqR) out.push(`${leftCompact} | ${r}`);
+          }
+        }
+        out.push(`${leftFull}${suf}`, `${leftCompact}${suf}`, leftFull, leftCompact);
+        return out;
+      }
+
+      // Helper for Brand-First concise (UNice style)
+      function buildBrandFirstCandidates(withBrand = true) {
+        const b = withBrand ? brand : "";
+        if (!hasBodyStyle) {
+          return [
+            cleanTitleAssembly([b, fullLace || "HD Lace", gluelessTag, materialShort, "Wig,", drawShort]),
+            cleanTitleAssembly([b, fullLace || "HD Lace", gluelessTag, materialShort, "Wig,", drawCompact]),
+            cleanTitleAssembly([b, fullLace || "HD Lace", gluelessTag, materialShort, "Wig"]),
+            cleanTitleAssembly([b, fullLace || "HD Lace", gluelessTag, drawCompact, "Wig"]),
+            cleanTitleAssembly([b, laceCompact || "HD Lace", gluelessTag, materialShort, "Wig"]),
+            cleanTitleAssembly([b, fullLace || "HD Lace", gluelessTag, "Wig"]),
+            cleanTitleAssembly([fullLace || "HD Lace", gluelessTag, materialShort, "Wig"])
+          ];
+        }
+        if (isAtomicStyle) {
+          return [
+            cleanTitleAssembly([b, edgesFeature, colorOpt, customPhrase, texOpt, parting, gluelessTag, style, materialShort, drawCompact]),
+            cleanTitleAssembly([b, edgesFeature, colorOpt, texOpt, parting, gluelessTag, style, materialShort]),
+            cleanTitleAssembly([b, edgesFeature, colorOpt, texOpt, gluelessTag, style, materialShort, drawCompact]),
+            cleanTitleAssembly([b, edgesFeature, colorOpt, texOpt, gluelessTag, style, materialShort]),
+            cleanTitleAssembly([b, colorOpt, texOpt, gluelessTag, style, drawCompact]),
+            cleanTitleAssembly([b, colorOpt, texOpt, gluelessTag, style]),
+            cleanTitleAssembly([colorOpt, texOpt, gluelessTag, style, materialShort])
+          ];
+        }
+        return [
+          cleanTitleAssembly([b, edgesFeature, colorOpt, customPhrase, texOpt, parting, styleToken, fullLace, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([b, edgesFeature, colorOpt, texOpt, styleToken, fullLace, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([b, edgesFeature, colorOpt, texOpt, parting, styleToken, laceCompact, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([b, edgesFeature, colorOpt, texOpt, parting, styleToken, fullLace, gluelessTag, wigWord]),
+          cleanTitleAssembly([b, edgesFeature, colorOpt, texOpt, styleToken, laceCompact, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([b, colorOpt, texOpt, styleToken, fullLace, gluelessTag, wigWord]),
+          cleanTitleAssembly([b, colorOpt, texOpt, styleToken, laceCompact, gluelessTag, wigWord]),
+          cleanTitleAssembly([colorOpt, texOpt, styleToken, fullLace, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([b, texOpt, styleToken, gluelessTag, wigWord])
+        ];
+      }
+
+      // Helper for No-Brand Max-Volume (all 70 chars go to search keywords!)
+      function buildNoBrandCandidates() {
+        if (!hasBodyStyle) {
+          return [
+            cleanTitleAssembly([useGlueless ? "Wear & Go" : "", fullLace || "HD Lace", gluelessTag, materialShort, "Wig", drawShort]),
+            cleanTitleAssembly([useGlueless ? "Wear & Go" : "", fullLace || "HD Lace", gluelessTag, materialShort, "Wig", drawCompact]),
+            cleanTitleAssembly([gluelessTag, fullLace || "HD Lace", materialShort, "Wig", drawShort]),
+            cleanTitleAssembly([gluelessTag, fullLace || "HD Lace", materialShort, "Wig"]),
+            cleanTitleAssembly([gluelessTag, laceCompact || "HD Lace", materialShort, "Wig"])
+          ];
+        }
+        if (isAtomicStyle) {
+          return [
+            cleanTitleAssembly([useGlueless ? "Wear & Go" : "", edgesFeature, colorOpt, texOpt, parting, gluelessTag, style, materialShort, drawCompact]),
+            cleanTitleAssembly([edgesFeature, colorOpt, texOpt, parting, gluelessTag, style, materialShort, drawCompact]),
+            cleanTitleAssembly([edgesFeature, colorOpt, texOpt, gluelessTag, style, materialShort, drawCompact]),
+            cleanTitleAssembly([edgesFeature, colorOpt, texOpt, gluelessTag, style, materialShort]),
+            cleanTitleAssembly([colorOpt, texOpt, gluelessTag, style, materialShort])
+          ];
+        }
+        return [
+          cleanTitleAssembly([edgesFeature, colorOpt, customPhrase, texOpt, parting, styleToken, fullLace, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([gluelessTag, edgesFeature, colorOpt, texOpt, styleToken, fullLace, materialShort, wigWord, drawCompact]),
+          cleanTitleAssembly([edgesFeature, colorOpt, texOpt, styleToken, fullLace, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([edgesFeature, colorOpt, texOpt, parting, styleToken, laceCompact, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([edgesFeature, colorOpt, texOpt, styleToken, laceCompact, gluelessTag, materialShort, wigWord]),
+          cleanTitleAssembly([colorOpt, texOpt, styleToken, fullLace, gluelessTag, wigWord]),
+          cleanTitleAssembly([colorOpt, texOpt, styleToken, gluelessTag, materialShort, wigWord])
+        ];
+      }
+
+      // Helper for Shopping Conversion Page Title
+      function buildShoppingCandidates() {
+        const hookFull = cleanTitleAssembly([gluelessTag, drawShort || "Wear & Go"]);
+        const hookCompact = cleanTitleAssembly([gluelessTag, drawCompact || "Wear & Go"]);
+        const leftFull = hasBodyStyle
+          ? cleanTitleAssembly([brand, edgesFeature, colorOpt, texOpt, styleToken, fullLace, wigWord])
+          : cleanTitleAssembly([brand, fullLace || "HD Lace", materialShort, "Wig"]);
+        const leftCompact = hasBodyStyle
+          ? cleanTitleAssembly([brand, colorOpt, texOpt, styleToken, laceCompact, wigWord])
+          : cleanTitleAssembly([brand, laceCompact || "HD Lace", "Wig"]);
+        const leftWithMat = hasBodyStyle
+          ? cleanTitleAssembly([brand, colorOpt, texOpt, styleToken, fullLace, materialShort, wigWord])
+          : leftFull;
+        return [
+          hookFull ? `${leftWithMat}, ${hookFull}` : leftWithMat,
+          hookFull ? `${leftFull}, ${hookFull}` : leftFull,
+          hookCompact ? `${leftFull}, ${hookCompact}` : leftFull,
+          hookCompact ? `${leftCompact}, ${hookCompact}` : leftCompact,
+          ...buildBrandFirstCandidates(true)
+        ];
+      }
+
+      // Helper for Black Women Audience Page Title
+      function buildAudienceCandidates() {
+        const aud = isSynthetic ? "for Women" : "for Black Women";
+        const wigAud = isAtomicStyle ? `${style} ${aud}` : `Wigs ${aud}`;
+        if (!hasBodyStyle) {
+          return [
+            cleanTitleAssembly([fullLace || "HD Lace", gluelessTag, materialShort, wigAud, brandSuffix]),
+            cleanTitleAssembly([fullLace || "HD Lace", gluelessTag, materialShort, wigAud]),
+            cleanTitleAssembly([laceCompact || "HD Lace", gluelessTag, materialShort, wigAud]),
+            cleanTitleAssembly([fullLace || "HD Lace", gluelessTag, wigAud])
+          ];
+        }
+        return [
+          cleanTitleAssembly([edgesFeature, colorOpt, texOpt, styleNoWig && !isAtomicStyle ? styleNoWig : "", fullLace, gluelessTag, materialShort, wigAud]),
+          cleanTitleAssembly([edgesFeature, colorOpt, texOpt, styleNoWig && !isAtomicStyle ? styleNoWig : "", laceCompact, gluelessTag, materialShort, wigAud]),
+          cleanTitleAssembly([colorOpt, texOpt, styleNoWig && !isAtomicStyle ? styleNoWig : "", fullLace, gluelessTag, wigAud]),
+          cleanTitleAssembly([colorOpt, texOpt, styleNoWig && !isAtomicStyle ? styleNoWig : "", gluelessTag, materialShort, wigAud]),
+          cleanTitleAssembly([texOpt, styleNoWig && !isAtomicStyle ? styleNoWig : "", gluelessTag, wigAud])
+        ];
+      }
+
+      let candidates = [];
+      if (effectiveMode === "luvme") candidates = buildLuvmeCandidates(true);
+      else if (effectiveMode === "unice" || effectiveMode === "brand_first") candidates = buildBrandFirstCandidates(true);
+      else if (effectiveMode === "nadula" || effectiveMode === "no_brand") candidates = buildNoBrandCandidates();
+      else if (effectiveMode === "shopping") candidates = buildShoppingCandidates();
+      else if (effectiveMode === "amazon") candidates = buildAudienceCandidates();
+      else candidates = buildLuvmeCandidates(true);
+
+      return fitWithinCharLimit(candidates, maxLen);
+    }
+
+    function buildPolishedMetaDescriptions(strategyId, ctx, preferredStyle = "conversion") {
+      const {
+        brand, style, styleNoWig, texture, parting, color, customPhrase,
+        lengthSpec, density, materialShort, isSynthetic, isBraided,
+        useGlueless, bangsFeature, edgesFeature, fullLace, laceCompact,
+        drawShort, otherFeatures, isAtomicStyle
+      } = ctx;
+
+      const colorOpt = color && color !== "Natural Black" ? color : "";
+      const texOpt = texture && !styleNoWig.toLowerCase().includes(texture.toLowerCase()) ? texture : "";
+      const brandName = brand || "Cynosure";
+
+      const descSubjectFull = isAtomicStyle
+        ? cleanTitleAssembly([brand, useGlueless ? "Glueless" : "", edgesFeature, colorOpt, customPhrase, texOpt, parting, materialShort, style])
+        : cleanTitleAssembly([brand, useGlueless ? "Glueless" : "", edgesFeature, colorOpt, customPhrase, texOpt, parting, styleNoWig, fullLace, materialShort, "Wig"]);
+
+      const descSubjectCompact = isAtomicStyle
+        ? cleanTitleAssembly([brand, useGlueless ? "Glueless" : "", colorOpt, texOpt, materialShort, style])
+        : cleanTitleAssembly([brand, useGlueless ? "Glueless" : "", colorOpt, texOpt, styleNoWig, laceCompact || fullLace, materialShort, "Wig"]);
+
+      const descSubjectNoBrand = isAtomicStyle
+        ? cleanTitleAssembly([useGlueless ? "Glueless" : "", colorOpt, texOpt, materialShort, style])
+        : cleanTitleAssembly([useGlueless ? "Glueless" : "", colorOpt, texOpt, styleNoWig, fullLace, materialShort, "Wig"]);
+
+      const featRaw = [
+        drawShort ? proseFormatFeature(drawShort) : "",
+        bangsFeature ? proseFormatFeature(bangsFeature) : "",
+        density ? proseFormatFeature(density) : "",
+        lengthSpec ? proseFormatFeature(lengthSpec) : "",
+        ...otherFeatures.slice(0, 2).map(proseFormatFeature)
+      ].filter(Boolean);
+
+      const joinWithClosing = (items, closing) => {
+        if (!items || items.length === 0) return closing;
+        return `${items.join(", ")}, ${closing}`;
+      };
+
+      const closeConversion = isBraided
+        ? "lightweight comfort & neat salon-ready protective styling"
+        : useGlueless
+        ? "seamless hairline melt & effortless 3-second wear"
+        : "natural hairline melt & soft, tangle-free movement";
+
+      const closeBenefit = isBraided
+        ? "zero tension, natural hairline & long-lasting protective wear"
+        : useGlueless
+        ? "no glue needed, invisible melt & beginner-friendly comfort"
+        : "realistic hairline, breathable cap & all-day comfort";
+
+      const closeConcise = useGlueless
+        ? "ready to wear straight out of the box"
+        : "soft, natural-looking finish for daily wear";
+
+      function pickBestMeta(candidates) {
+        const clean = candidates
+          .filter(Boolean)
+          .map(s => s.replace(/\s{2,}/g, " ").replace(/\.\./g, ".").replace(/,\s*\./g, ".").trim());
+        const ideal = clean.find(c => c.length >= 115 && c.length <= 158);
+        if (ideal) return ideal;
+        const under = clean.find(c => c.length <= 158);
+        if (under) return under;
+        let fallback = fitWithinCharLimit(clean, 157);
+        if (!/[.!]$/.test(fallback)) fallback += ".";
+        return fallback;
+      }
+
+      const f1 = featRaw.slice(0, 2);
+      const f2 = featRaw.slice(0, 3);
+      const fOne = featRaw.slice(0, 1);
+
+      const strategyOpeners = {
+        luvme: `Shop ${descSubjectFull}`,
+        unice: `Discover ${descSubjectFull}`,
+        nadula: useGlueless ? `Wear & Go ${descSubjectFull}` : `Shop ${descSubjectFull}`,
+        shopping: `Upgrade your look with ${descSubjectFull}`,
+        amazon: !isSynthetic ? `Shop ${descSubjectNoBrand} for Black women` : `Shop ${descSubjectFull}`
+      };
+      const leadFull = strategyOpeners[strategyId] || `Shop ${descSubjectFull}`;
+      const leadCompact = strategyId === "amazon" && !isSynthetic
+        ? `Shop ${descSubjectNoBrand} for Black women`
+        : `Shop ${descSubjectCompact}`;
+
+      const conversionMeta = pickBestMeta([
+        f1.length ? `${leadFull}. Enjoy ${joinWithClosing(f1, closeConversion)}.` : `${leadFull}. Enjoy ${closeConversion}. Shop now!`,
+        fOne.length ? `${leadFull}. Enjoy ${joinWithClosing(fOne, closeConversion)}.` : "",
+        f1.length ? `${leadCompact}. Enjoy ${joinWithClosing(f1, closeConversion)}. Fast shipping!` : "",
+        f1.length ? `${leadCompact}. Enjoy ${joinWithClosing(f1, closeConversion)}.` : "",
+        `${leadFull}. ${closeConversion.charAt(0).toUpperCase() + closeConversion.slice(1)}.`,
+        `${leadCompact}. ${closeConversion.charAt(0).toUpperCase() + closeConversion.slice(1)}.`
+      ]);
+
+      const benefitLead = strategyId === "amazon" && !isSynthetic
+        ? `${descSubjectNoBrand} for Black women`
+        : descSubjectFull;
+      const benefitMeta = pickBestMeta([
+        f1.length ? `Upgrade your look with ${benefitLead}. Features ${joinWithClosing(f1, closeBenefit)}.` : `Upgrade your look with ${benefitLead}. Features ${closeBenefit}.`,
+        fOne.length ? `Discover ${benefitLead} with ${joinWithClosing(fOne, closeBenefit)}. Shop ${brandName}!` : "",
+        f1.length ? `Discover ${descSubjectCompact} with ${joinWithClosing(f1, closeBenefit)}.` : "",
+        `Discover ${descSubjectCompact}. ${closeBenefit.charAt(0).toUpperCase() + closeBenefit.slice(1)}. Shop ${brandName}.`
+      ]);
+
+      const conciseMeta = pickBestMeta([
+        f2.length ? `${descSubjectFull} — ${joinWithClosing(f2, closeConcise)}. Order today from ${brandName}.` : "",
+        f1.length ? `${descSubjectFull} — ${joinWithClosing(f1, closeConcise)}.` : "",
+        f2.length ? `${descSubjectCompact} — ${joinWithClosing(f2, closeConcise)}.` : "",
+        `${descSubjectCompact} — ${closeConcise}. Shop ${brandName} official store.`
+      ]);
+
+      const map = {
+        conversion: [conversionMeta, benefitMeta, conciseMeta],
+        benefit: [benefitMeta, conversionMeta, conciseMeta],
+        concise: [conciseMeta, conversionMeta, benefitMeta]
+      };
+      // Deduplicate while preserving order
+      return Array.from(new Set((map[preferredStyle] || map.conversion).filter(Boolean)));
+    }
+
+    function generateSEOTitles(preserveOverrides = false) {
+      const raw = state.query.trim();
+      const emptyBox = document.getElementById("empty-state-box");
+      const resultsWrap = document.getElementById("results-wrapper");
+
+      const slots = parseUserQuery(raw);
+      renderParsedRowAndAddons(slots);
+
+      if (!preserveOverrides) {
+        state.editorOverrides = {};
+      }
+
+      if (!raw || (slots.badges.length === 0 && !raw.match(/[a-zA-Z0-9]/))) {
+        emptyBox.classList.remove("hidden");
+        resultsWrap.classList.add("hidden");
+        return;
+      }
+      emptyBox.classList.add("hidden");
+      resultsWrap.classList.remove("hidden");
+
+      const ctx = buildTitleContext(slots, {
+        brand: state.brand,
+        includeBrand: state.includeBrand,
+        smartBoost: state.smartBoost,
+        defaultMaterial: state.defaultMaterial,
+        series: state.series
+      });
+
+      const {
+        brand, series, style, styleNoWig, texture, parting, color, lengthSpec,
+        density, material, materialShort, isSynthetic, useGlueless, secondaryWear,
+        bangsFeature, edgesFeature, drawstringFeature, otherFeatures, customPhrase,
+        fullLace, drawShort, isAtomicStyle
+      } = ctx;
+
+      // Strategy 1: Luvme-Style Concise High-CTR Title (strictly <= 70 chars)
+      const luvmeTitle = buildStrategyPageTitle("luvme", ctx, "luvme", 70);
+
+      // Strategy 2: UNice-Style Branded Storefront H1 Title (Rich, complete storefront H1)
       const uniceTitle = isAtomicStyle
         ? cleanTitleAssembly([
             brand, series, edgesFeature, color && color !== "Natural Black" ? color : "",
@@ -1774,7 +2345,7 @@
             bangsFeature, drawstringFeature, density, otherFeatures.slice(0, 2).join(" ")
           ]);
 
-      // Build Strategy 3: Nadula / Hermosa Style Full Long-Tail Harvester (Black women high-intent synonyms)
+      // Strategy 3: Nadula / Hermosa Style Full Long-Tail Harvester
       const nadulaTitle = isAtomicStyle
         ? cleanTitleAssembly([
             brand, useGlueless ? "Wear and Go" : "", edgesFeature, color, lengthSpec,
@@ -1791,7 +2362,7 @@
             otherFeatures.join(" "), !otherFeatures.includes("Beginner Friendly") ? "Beginner Friendly" : ""
           ]);
 
-      // Build Strategy 4: Google Shopping / TikTok Shop High-Conversion Card Title
+      // Strategy 4: Google Shopping / TikTok Shop High-Conversion Card Title
       const shopLeft = isAtomicStyle
         ? cleanTitleAssembly([brand, edgesFeature, lengthSpec, color, customPhrase, texture, parting, style, materialShort])
         : cleanTitleAssembly([brand, edgesFeature, lengthSpec, color, customPhrase, texture, parting, styleNoWig, fullLace, materialShort, "Wig"]);
@@ -1804,7 +2375,7 @@
       ].filter(Boolean);
       const shopTitle = shopBullets.length ? `${shopLeft}, ${shopBullets.join(", ")}` : shopLeft;
 
-      // Build Strategy 5: Amazon / Black Women High-Volume Audience Search Title
+      // Strategy 5: Amazon / Black Women High-Volume Audience Search Title
       const amazonTitle = isAtomicStyle
         ? cleanTitleAssembly([
             brand, edgesFeature, customPhrase, texture, parting, useGlueless ? "Glueless" : "", style,
@@ -1829,16 +2400,16 @@
         {
           id: "luvme",
           strategy: "Google 首屏高点击版（仿 Luvme 极简公式）",
-          badge: "★ 最推荐填 Shopify Page Title (≤70字)",
-          why: "严格控制在 Shopify 70 字符上限内！把新品最高搜索意图的词顶在第 1 字符，竖线 | 分隔免胶与蕾丝卖点、品牌后置，Google 自然搜索零截断、点击率最高。",
+          badge: "精简高 CTR · 标题与 Page Title 双适配",
+          why: "把新品最高搜索意图的词顶在第 1 字符，竖线 | 分隔免胶与蕾丝卖点、品牌后置，Google 自然搜索零截断、点击率最高。",
           title: luvmeTitle,
           slug: toSlug(`${edgesFeature} ${color} ${customPhrase} ${texture} ${parting} ${slugStyle} ${fullLace} ${useGlueless ? "glueless" : ""} ${drawShort} ${materialShort} ${slugEndWig}`)
         },
         {
           id: "unice",
           strategy: "独立站商品页主标题（仿 UNice 品牌公式）",
-          badge: "推荐作独立站商品 H1 主标题",
-          why: "英语表达地道流畅，品牌名 + 核心规格 + 材质 + 卖点一气呵成，最适合商品详情页展示与社媒达人种草回搜。",
+          badge: "★ 推荐：长产品标题 H1 + 独立 Page Title",
+          why: "产品标题完整保留全部规格与卖点（适合商品页展示与达人回搜）；下方已自动拆出严格 ≤" + state.pageTitleLimit + " 字符的 Shopify Page Title，直接分栏填写不截断。",
           title: uniceTitle,
           slug: toSlug(`${brand} ${edgesFeature} ${color} ${texture} ${parting} ${slugStyle} ${fullLace} ${useGlueless ? "glueless" : ""} ${drawShort} ${materialShort} ${slugEndWig}`)
         },
@@ -1846,15 +2417,15 @@
           id: "nadula",
           strategy: "黑人女性高频词全收割版（仿 Nadula / Hermosa）",
           badge: "新品冷启动 · 覆盖搜索量最大",
-          why: "结合黑人女性搜假发的高频同义词（Wear and Go / Glueless / Put On and Go / Beginner Friendly），最大化抢占精准长尾搜索流量。",
+          why: "产品标题完整收割 Wear and Go / Glueless / Put On and Go / Beginner Friendly 等高频同义词；配套独立 Page Title 仅保留核心高搜词，确保 Shopify 后台完美放下。",
           title: nadulaTitle,
-          slug: toSlug(nadulaTitle)
+          slug: toSlug(`${edgesFeature} ${color} ${texture} ${parting} ${slugStyle} ${fullLace} ${useGlueless ? "glueless" : ""} ${drawShort} ${materialShort} ${slugEndWig}`)
         },
         {
           id: "shopping",
           strategy: "Google Shopping / TikTok Shop 爆款转化版",
           badge: "适合购物广告 & TikTok Shop",
-          why: "前 70 字符精准曝光品牌、规格、蕾丝与材质，后半段用逗号列出防滑抽绳、新手即戴等下单刺激点，瀑布流卡片转化率更高。",
+          why: "产品标题前半段打核心规格，后半段列出防滑抽绳、新手即戴等转化刺激点；同步提供精简版 Shopify Page Title 兼顾自然搜索展示。",
           title: shopTitle,
           slug: toSlug(`${shopLeft} ${drawShort} ${useGlueless ? "glueless" : ""}`)
         },
@@ -1862,7 +2433,7 @@
           id: "amazon",
           strategy: "非裔女性人群大词全权重版（适合 Amazon / 独立站长尾）",
           badge: "精准命中 Wigs for Black Women (40.5K/月)",
-          why: "显式融入黑人女性高频过滤词「Wigs for Black Women」，精准避开白人化纤假发竞品干扰，在平台搜索和 Google 长尾查询中转化更准。",
+          why: "显式融入黑人女性高频过滤词「Wigs for Black Women」，精准避开白人化纤假发竞品干扰，且独立 Page Title 已精简至上限以内。",
           title: amazonTitle,
           slug: toSlug(`${texture} ${parting} ${slugStyle} ${fullLace} ${drawShort} ${materialShort} ${slugEndWig}`)
         }
@@ -1870,37 +2441,14 @@
 
       state.generatedTitles = rawList.map(item => {
         const analysis = analyzeTitleKeywords(item.title);
-        const coreDescBase = isAtomicStyle
-          ? cleanTitleAssembly([brand, useGlueless ? "Glueless" : "", edgesFeature, color, customPhrase, texture, parting, materialShort, style])
-          : cleanTitleAssembly([brand, useGlueless ? "Glueless" : "", edgesFeature, color, customPhrase, texture, parting, styleNoWig || "", fullLace, materialShort, "Wig"]);
-        const extraParts = [
-          drawShort,
-          density,
-          lengthSpec,
-          ...otherFeatures.slice(0, 2),
-          "seamless melt & beginner-friendly wear"
-        ].filter(Boolean);
-        let metaDesc = `Shop ${coreDescBase}.`.replace(/\s{2,}/g, " ").trim();
-        const keptExtras = [];
-        for (const ep of extraParts) {
-          const next = `Shop ${coreDescBase}. Features ${[...keptExtras, ep].join(", ")}.`.replace(/\s{2,}/g, " ").trim();
-          if (next.length <= 158) {
-            keptExtras.push(ep);
-            metaDesc = next;
-          }
-        }
-        if (!keptExtras.some(e => /beginner-friendly/i.test(e))) {
-          const shortClose = `Shop ${coreDescBase}. Features ${[...keptExtras, "beginner-friendly wear"].join(", ")}.`.replace(/\s{2,}/g, " ").trim();
-          if (shortClose.length <= 158) metaDesc = shortClose;
-        }
-        if (metaDesc.length > 158) {
-          metaDesc = metaDesc.slice(0, 157).replace(/\s+\S*$/, "").replace(/[.,\s]+$/, "") + ".";
-        }
+        const pageTitle = buildStrategyPageTitle(item.id, ctx, state.pageTitleMode, state.pageTitleLimit);
+        const metaVariants = buildPolishedMetaDescriptions(item.id, ctx, state.metaStyle);
+        const metaDesc = metaVariants[0] || "";
         const tags = Array.from(new Set([
           ...analysis.matched.slice(0, 8).map(m => m.kw),
           useGlueless ? "glueless wig" : "human hair wig"
         ])).slice(0, 10);
-        return { ...item, ...analysis, metaDesc, tags };
+        return { ...item, ...analysis, pageTitle, metaDesc, metaVariants, metaVariantIdx: 0, tags };
       });
 
       renderGeneratorOutputs(slots, useGlueless);
@@ -1994,6 +2542,30 @@
       `).join("");
     }
 
+    function getEffectiveListing(item) {
+      const ov = (item && state.editorOverrides[item.id]) || {};
+      return {
+        pageTitle: ov.pageTitle !== undefined ? ov.pageTitle : (item ? item.pageTitle : ""),
+        metaDesc: ov.metaDesc !== undefined ? ov.metaDesc : (item ? item.metaDesc : ""),
+        slug: ov.slug !== undefined ? ov.slug : (item ? item.slug : ""),
+        isCustomized: Boolean(ov.pageTitle !== undefined || ov.metaDesc !== undefined || ov.slug !== undefined)
+      };
+    }
+
+    function getCharMeterState(len, hardLimit, targetLimit = hardLimit, minIdeal = 0) {
+      const pct = Math.min(100, Math.round((len / hardLimit) * 100));
+      if (len > hardLimit) {
+        return { pct: 100, pillCls: "status-err", barColor: "var(--error)", over: true, shortText: `超 ${len - hardLimit} 字` };
+      }
+      if (len > targetLimit) {
+        return { pct, pillCls: "status-warn", barColor: "var(--warning)", over: false, shortText: "略超目标" };
+      }
+      if (minIdeal > 0 && len < minIdeal) {
+        return { pct, pillCls: "status-warn", barColor: "var(--warning)", over: false, shortText: "偏短" };
+      }
+      return { pct, pillCls: "status-ok", barColor: "var(--success)", over: false, shortText: "适配佳" };
+    }
+
     function renderGeneratorOutputs(slots, useGlueless) {
       const bestReach = Math.max(...state.generatedTitles.map(t => t.estReach));
       document.getElementById("total-pool-vol").textContent = `最高单标题覆盖月搜索量：${formatExact(bestReach)} / 月`;
@@ -2025,8 +2597,13 @@
         insights.push(`<div><strong class="text-[var(--warning)]">↑ 自动纠错提流：</strong>${escapeHtml(u.note)}</div>`);
       });
 
+      const uniceItem = state.generatedTitles.find(t => t.id === "unice");
+      if (uniceItem && uniceItem.len > 70) {
+        insights.push(`<div><strong class="text-[var(--success)]">✓ 标题与 Page Title 已自动分流：</strong>商品主标题（${uniceItem.len} 字符）保留全部卖点用于详情页 H1；独立生成的 Shopify Page Title 仅 <strong>${uniceItem.pageTitle.length}/70 字符</strong>，直接填后台搜索引擎列表零截断！</div>`);
+      }
+
       if (insights.length === 0) {
-        insights.push(`<div><strong class="text-[var(--success)]">✓ 选词结构极佳：</strong>品类主词、黑人女性核心痛点词与材质规格已配齐！推荐直接用第 1 条填 Shopify SEO Title，第 2 条作商品页 H1 主标题。</div>`);
+        insights.push(`<div><strong class="text-[var(--success)]">✓ 选词结构极佳：</strong>品类主词、黑人女性核心痛点词与材质规格已配齐！每套方案均已独立配好 ≤${state.pageTitleLimit} 字符的 Page Title 与 ≤160 字符 Meta 描述。</div>`);
       }
       document.getElementById("upgrade-insights").innerHTML = insights.join("");
 
@@ -2045,43 +2622,86 @@
       }
 
       renderSerpPreview();
+      renderShopifyEditor();
 
       document.getElementById("generated-results").innerHTML = state.generatedTitles.map((item, idx) => {
         const isSelected = idx === state.activeSerpIdx;
         const isSaved = state.savedTitles.some(s => s.title === item.title);
-        const lenStatus = item.id === "luvme"
-          ? (item.len <= 70
-              ? { text: `${item.len}/70 字符 · Shopify 完美适配`, cls: "text-[var(--success)]" }
-              : { text: `${item.len}/70 字符 · 略超建议微调`, cls: "text-[var(--warning)]" })
-          : item.len <= 70
-          ? { text: `${item.len}/70 字符 · SERP 零截断`, cls: "text-[var(--success)]" }
+        const eff = getEffectiveListing(item);
+        const ptMeter = getCharMeterState(eff.pageTitle.length, 70, state.pageTitleLimit, 25);
+        const metaMeter = getCharMeterState(eff.metaDesc.length, 160, 160, 85);
+
+        const h1LenBadge = item.len <= 70
+          ? { text: `${item.len} 字符 · 精简零截断`, cls: "status-ok" }
           : item.len <= 130
-          ? { text: `${item.len} 字符 · 长尾覆盖佳`, cls: "text-[var(--link)]" }
-          : { text: `${item.len} 字符 · 适合平台/Shopping`, cls: "text-[var(--warning)]" };
+          ? { text: `${item.len} 字符 · 商品页 H1 黄金长尾`, cls: "status-info" }
+          : { text: `${item.len} 字符 · 满配长尾 / Shopping`, cls: "status-warn" };
 
         return `
-          <article class="title-result-card bg-[var(--card)] border ${isSelected ? "border-[var(--primary)]" : "border-[var(--border)]"} rounded-xl p-4 sm:p-5 space-y-3.5 transition">
+          <article data-card-id="${escapeHtml(item.id)}" class="title-result-card bg-[var(--card)] border ${isSelected ? "border-[var(--primary)] is-selected" : "border-[var(--border)]"} rounded-xl p-4 sm:p-5 space-y-3.5 transition">
+            <!-- Header Row -->
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="text-sm font-semibold">${escapeHtml(item.strategy)}</span>
                 <span class="px-2 py-0.5 text-xs rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">${escapeHtml(item.badge)}</span>
               </div>
-              <div class="flex items-center gap-2.5 text-xs font-mono">
-                <span class="${lenStatus.cls}">${lenStatus.text}</span>
+              <div class="flex items-center gap-2 text-xs font-mono">
                 <span class="px-2 py-0.5 rounded-md bg-[var(--background)] border border-[var(--border)] font-semibold">SEO ${item.score}分</span>
               </div>
             </div>
 
-            <div class="rounded-lg bg-[var(--background)] border border-[var(--card-border)] p-3.5 cursor-pointer hover:border-[var(--primary)]/50 transition select-serp-trigger" data-idx="${idx}">
-              <div class="text-sm sm:text-base font-semibold leading-snug text-[var(--foreground)] break-words">${escapeHtml(item.title)}</div>
-              <div class="mt-2 text-xs text-[var(--muted-foreground)] font-mono break-all">
-                <span class="font-semibold text-[var(--foreground)]">URL Handle：</span>/products/${escapeHtml(item.slug)}
+            <!-- Zone 1: Product Title (Storefront H1 — Independent from 70-char Page Title) -->
+            <div class="h1-title-box space-y-1.5 cursor-pointer select-serp-trigger" data-idx="${idx}">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="field-kicker">
+                  <span class="field-kicker-dot"></span>
+                  <span>产品标题 · Product Title (商品页 H1 / 不受 70 字限制)</span>
+                </span>
+                <span class="status-pill ${h1LenBadge.cls}">${h1LenBadge.text}</span>
               </div>
-              <div class="mt-2 pt-2 border-t border-[var(--card-border)] text-xs text-[var(--muted-foreground)] leading-relaxed">
-                <span class="font-semibold text-[var(--foreground)]">Meta Description (${item.metaDesc.length}/160)：</span>${escapeHtml(item.metaDesc)}
+              <div class="text-sm sm:text-base font-semibold leading-snug text-[var(--foreground)] break-words">${escapeHtml(item.title)}</div>
+            </div>
+
+            <!-- Zone 2: Shopify Search Engine Listing (Page Title <=70, Meta <=160, URL Handle) -->
+            <div class="seo-listing-panel cursor-pointer select-serp-trigger" data-idx="${idx}">
+              <div class="seo-listing-header">
+                <span class="text-xs font-semibold text-[var(--foreground)]">Shopify 搜索引擎列表 · Search engine listing</span>
+                <span class="text-xs text-[var(--muted-foreground)]">${eff.isCustomized ? "已手动润色 · 点击可在右侧继续精修" : "独立控字 · 直接复制填 Shopify 后台"}</span>
+              </div>
+
+              <!-- Page Title (<=70) -->
+              <div class="seo-field-row space-y-1">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-[var(--foreground)]">Page title <span class="font-normal text-[var(--muted-foreground)]">（Shopify 上限 70 字）</span></span>
+                  <div class="flex items-center gap-1.5">
+                    <div class="char-meter"><div class="card-pt-bar char-meter-fill" style="width:${ptMeter.pct}%; background-color:${ptMeter.barColor};"></div></div>
+                    <span class="card-pt-pill status-pill ${ptMeter.pillCls}">${eff.pageTitle.length}/70</span>
+                  </div>
+                </div>
+                <div class="card-pt-text text-sm font-medium text-[var(--link)] leading-snug break-words">${escapeHtml(eff.pageTitle)}</div>
+              </div>
+
+              <!-- Meta Description (<=160) -->
+              <div class="seo-field-row space-y-1">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-[var(--foreground)]">Meta description <span class="font-normal text-[var(--muted-foreground)]">（Shopify 上限 160 字）</span></span>
+                  <div class="flex items-center gap-1.5">
+                    <div class="char-meter"><div class="card-meta-bar char-meter-fill" style="width:${metaMeter.pct}%; background-color:${metaMeter.barColor};"></div></div>
+                    <span class="card-meta-pill status-pill ${metaMeter.pillCls}">${eff.metaDesc.length}/160</span>
+                  </div>
+                </div>
+                <div class="card-meta-text text-xs text-[var(--muted-foreground)] leading-relaxed break-words">${escapeHtml(eff.metaDesc)}</div>
+              </div>
+
+              <!-- URL Handle -->
+              <div class="seo-field-row">
+                <div class="text-xs text-[var(--muted-foreground)] font-mono break-all">
+                  <span class="font-semibold text-[var(--foreground)]">URL handle：</span>products/<span class="card-slug-text">${escapeHtml(eff.slug)}</span>
+                </div>
               </div>
             </div>
 
+            <!-- Matched High-Volume Keywords -->
             <div class="space-y-1.5">
               <div class="text-xs text-[var(--muted-foreground)]">
                 命中的 Google 高搜索量词（预估覆盖月搜 <strong class="text-[var(--foreground)] font-mono">${formatExact(item.estReach)}</strong>）：
@@ -2098,13 +2718,16 @@
               </div>
             </div>
 
+            <!-- Rationale -->
             <div class="text-xs text-[var(--muted-foreground)] leading-relaxed border-t border-[var(--card-border)] pt-2.5">
               <strong class="text-[var(--foreground)]">命名逻辑：</strong>${escapeHtml(item.why)}
             </div>
 
+            <!-- Action Buttons (Clearly Separated Product Title vs Page Title vs Meta) -->
             <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
               <div class="flex flex-wrap items-center gap-2">
-                <button type="button" class="btn-copy-title px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium hover:opacity-95 cursor-pointer" data-idx="${idx}">复制标题</button>
+                <button type="button" class="btn-copy-title px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium hover:opacity-95 cursor-pointer" data-idx="${idx}">复制产品标题</button>
+                <button type="button" class="btn-copy-page-title btn-page-title-copy px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer" data-idx="${idx}">复制 Page Title</button>
                 <button type="button" class="btn-copy-meta px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制 Meta 描述</button>
                 <button type="button" class="btn-copy-url px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制 URL</button>
                 <button type="button" class="btn-copy-kit px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制完整 SEO 包</button>
@@ -2113,7 +2736,7 @@
                 </button>
               </div>
               <button type="button" class="select-serp-trigger text-xs text-[var(--link)] hover:underline cursor-pointer" data-idx="${idx}">
-                ${isSelected ? "● 正在右侧预览 SERP" : "在右侧预览搜索效果"}
+                ${isSelected ? "● 正在右侧预览与精修" : "在右侧预览 / 微调"}
               </button>
             </div>
           </article>
@@ -2121,17 +2744,88 @@
       }).join("");
     }
 
+    function updateActiveCardListingDOM() {
+      const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
+      if (!item) return;
+      const card = document.querySelector(`article[data-card-id="${item.id}"]`);
+      if (!card) return;
+      const eff = getEffectiveListing(item);
+      const ptMeter = getCharMeterState(eff.pageTitle.length, 70, state.pageTitleLimit, 25);
+      const metaMeter = getCharMeterState(eff.metaDesc.length, 160, 160, 85);
+
+      const ptText = card.querySelector(".card-pt-text");
+      const ptPill = card.querySelector(".card-pt-pill");
+      const ptBar = card.querySelector(".card-pt-bar");
+      if (ptText) ptText.textContent = eff.pageTitle;
+      if (ptPill) { ptPill.textContent = `${eff.pageTitle.length}/70`; ptPill.className = `card-pt-pill status-pill ${ptMeter.pillCls}`; }
+      if (ptBar) { ptBar.style.width = `${ptMeter.pct}%`; ptBar.style.backgroundColor = ptMeter.barColor; }
+
+      const metaText = card.querySelector(".card-meta-text");
+      const metaPill = card.querySelector(".card-meta-pill");
+      const metaBar = card.querySelector(".card-meta-bar");
+      if (metaText) metaText.textContent = eff.metaDesc;
+      if (metaPill) { metaPill.textContent = `${eff.metaDesc.length}/160`; metaPill.className = `card-meta-pill status-pill ${metaMeter.pillCls}`; }
+      if (metaBar) { metaBar.style.width = `${metaMeter.pct}%`; metaBar.style.backgroundColor = metaMeter.barColor; }
+
+      const slugText = card.querySelector(".card-slug-text");
+      if (slugText) slugText.textContent = eff.slug;
+    }
+
+    function renderShopifyEditor() {
+      const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
+      if (!item) return;
+      const eff = getEffectiveListing(item);
+
+      const ptInput = document.getElementById("editor-page-title");
+      const metaInput = document.getElementById("editor-meta-desc");
+      const slugInput = document.getElementById("editor-url-slug");
+      if (ptInput && ptInput.value !== eff.pageTitle) ptInput.value = eff.pageTitle;
+      if (metaInput && metaInput.value !== eff.metaDesc) metaInput.value = eff.metaDesc;
+      if (slugInput && slugInput.value !== eff.slug) slugInput.value = eff.slug;
+
+      const ptMeter = getCharMeterState(eff.pageTitle.length, 70, state.pageTitleLimit, 25);
+      const ptCount = document.getElementById("editor-pt-count");
+      const ptBar = document.getElementById("editor-pt-bar");
+      if (ptCount) { ptCount.textContent = `${eff.pageTitle.length}/70`; ptCount.className = `status-pill ${ptMeter.pillCls}`; }
+      if (ptBar) { ptBar.style.width = `${ptMeter.pct}%`; ptBar.style.backgroundColor = ptMeter.barColor; }
+      if (ptInput) ptInput.classList.toggle("is-over", ptMeter.over);
+
+      const metaMeter = getCharMeterState(eff.metaDesc.length, 160, 160, 85);
+      const metaCount = document.getElementById("editor-meta-count");
+      const metaBar = document.getElementById("editor-meta-bar");
+      if (metaCount) { metaCount.textContent = `${eff.metaDesc.length}/160`; metaCount.className = `status-pill ${metaMeter.pillCls}`; }
+      if (metaBar) { metaBar.style.width = `${metaMeter.pct}%`; metaBar.style.backgroundColor = metaMeter.barColor; }
+      if (metaInput) metaInput.classList.toggle("is-over", metaMeter.over);
+    }
+
     function renderSerpPreview() {
       const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
       if (!item) return;
+      const eff = getEffectiveListing(item);
+      const activeIdxLabel = document.getElementById("serp-active-label");
+      if (activeIdxLabel) {
+        activeIdxLabel.textContent = `当前预览：方案 ${state.activeSerpIdx + 1} 的 Page Title（与 H1 分离）`;
+      }
+
       const maxChars = state.serpMode === "desktop" ? 70 : 58;
-      const truncated = item.title.length > maxChars ? item.title.slice(0, maxChars).trimEnd() + "..." : item.title;
+      const truncated = eff.pageTitle.length > maxChars ? eff.pageTitle.slice(0, maxChars).trimEnd() + "..." : eff.pageTitle;
       const maxDesc = state.serpMode === "desktop" ? 160 : 118;
-      const descPreview = item.metaDesc.length > maxDesc ? item.metaDesc.slice(0, maxDesc).trimEnd() + "..." : item.metaDesc;
+      const descPreview = eff.metaDesc.length > maxDesc ? eff.metaDesc.slice(0, maxDesc).trimEnd() + "..." : eff.metaDesc;
       const brandLabel = state.brand.trim() || "Cynosure Hair";
       const domain = state.brand.trim().toLowerCase().includes("cynosure") || !state.brand.trim()
         ? "www.cynosurehair.com"
         : `www.${state.brand.trim().toLowerCase().replace(/[^a-z0-9]/g, "")}.com`;
+
+      const ptOk = eff.pageTitle.length <= 70;
+      const metaOk = eff.metaDesc.length <= 160;
+      let statusHtml = "";
+      if (ptOk && metaOk) {
+        statusHtml = `<span class="text-[var(--success)]">✓ Page Title ${eff.pageTitle.length}/70 · Meta ${eff.metaDesc.length}/160，完美符合 Shopify 字数限制</span>`;
+      } else if (!ptOk) {
+        statusHtml = `<span class="text-[var(--error)]">! Page Title 已超 Shopify 70 字上限（${eff.pageTitle.length}/70），请在下方精简 ${eff.pageTitle.length - 70} 个字符</span>`;
+      } else {
+        statusHtml = `<span class="text-[var(--error)]">! Meta Description 已超 Shopify 160 字上限（${eff.metaDesc.length}/160），请在下方精简 ${eff.metaDesc.length - 160} 个字符</span>`;
+      }
 
       document.getElementById("serp-preview-body").innerHTML = `
         <div class="flex items-center gap-2 text-xs text-[var(--muted-foreground)]">
@@ -2139,17 +2833,12 @@
           <div class="min-w-0 truncate">
             <span class="text-[var(--foreground)] font-medium">${escapeHtml(brandLabel)}</span>
             <span class="mx-1">›</span>
-            <span class="font-mono">${escapeHtml(domain)} › products › ${escapeHtml(item.slug.slice(0, 30))}${item.slug.length > 30 ? "..." : ""}</span>
+            <span class="font-mono">${escapeHtml(domain)} › products › ${escapeHtml(eff.slug.slice(0, 30))}${eff.slug.length > 30 ? "..." : ""}</span>
           </div>
         </div>
         <div class="text-sm sm:text-base font-medium text-[var(--link)] leading-snug break-words">${escapeHtml(truncated)}</div>
-        <div class="text-xs text-[var(--muted-foreground)] leading-relaxed">${escapeHtml(descPreview)}</div>
-        <div class="pt-1 text-xs">
-          ${item.title.length <= 70
-            ? `<span class="text-[var(--success)]">✓ 符合 Shopify 70 字符上限 (${item.title.length}/70) · Meta ${item.metaDesc.length}/160，首屏展示极佳</span>`
-            : `<span class="text-[var(--warning)]">共 ${item.title.length} 字符（核心词已前置，适合商品页 H1 主标题或 Shopping 标题）</span>`
-          }
-        </div>
+        <div class="text-xs text-[var(--muted-foreground)] leading-relaxed break-words">${escapeHtml(descPreview)}</div>
+        <div class="pt-1 text-xs">${statusHtml}</div>
       `;
     }
 
@@ -2425,15 +3114,15 @@
         checks.push({ ok: true, title: "无廉价/堆砌敏感词", desc: "措辞专业干净，符合独立站品牌质感。" });
       }
 
-      if (raw.length <= 68) {
-        checks.push({ ok: true, title: `长度极佳（${raw.length} 字符）`, desc: "Google 搜索结果完整展示零截断，自然点击率更高。" });
+      if (raw.length <= 70) {
+        checks.push({ ok: true, title: `长度适中（${raw.length}/70 字符）`, desc: "同时满足 Shopify Page Title（70 字上限）与 Google 自然搜索完整展示。" });
       } else if (raw.length <= 135) {
-        checks.push({ ok: true, title: `长尾均衡（${raw.length} 字符）`, desc: "适合独立站 H1 或 Shopping 标题，建议另配 ≤65 字符精简版作 SEO Meta Title。" });
+        checks.push({ ok: true, title: `长尾均衡（${raw.length} 字符）`, desc: "适合用作独立站商品页 H1 主标题；填 Shopify Page Title 时请用下方独立精简版（≤70 字），避免截断。" });
       } else {
-        checks.push({ ok: false, title: `标题偏长（${raw.length} 字符）`, desc: "容易在搜索结果里截断关键属性，建议精简重复词。" });
+        checks.push({ ok: false, title: `标题偏长（${raw.length} 字符）`, desc: "作为商品页 H1/Shopping 尚可，但直接填 Shopify Page Title 会被硬截断，请务必使用下方 ≤70 字符独立 Page Title。" });
       }
 
-      // Faithfully rewrite using our universal parser
+      // Faithfully rewrite using our shared universal engine
       const cleanedRaw = normalizeInputText(raw)
         .replace(/\bculry\b/gi, "Curly")
         .replace(/\bbabe\s+hair\b/gi, "Baby Hair")
@@ -2445,53 +3134,28 @@
         .trim();
 
       const p = parseUserQuery(cleanedRaw);
-      const brand = state.includeBrand && state.brand.trim() ? state.brand.trim() : "";
-      const styleNoWig = (p.styles[0] || "").replace(/\s+Wigs?$/i, "").trim();
-      const texture = p.textures[0] || "";
-      const parting = p.partings[0] || "";
-      const color = p.colors[0] || "";
-      const lace = p.laces[0] || "";
-      const preCut = p.features.find(f => /pre-cut/i.test(f)) || "";
-      const draw = p.features.find(f => /drawstring|invisi-string/i.test(f)) || "";
-      const bangs = p.features.find(f => /bangs/i.test(f)) || "";
-      const otherFeats = p.features.filter(f => f !== preCut && f !== draw && f !== bangs);
-      const fullLace = lace ? (preCut && !/pre-cut/i.test(lace) ? `${lace} ${preCut}` : lace) : preCut;
-      const laceCompact = fullLace.replace(/\bPre-Cut\s+HD\s+Lace\b/i, "HD Lace").replace(/\bPre-Cut\s+Lace\b/i, "Lace");
-      const mat = p.materials[0] || "100% Human Hair";
-      const matShort = mat.replace(/^100%\s*/i, "");
-      const hasGlue = p.wears.some(w => /glueless/i.test(w)) || p.impliedGlueless;
-      const lenSpec = p.lengths[0] || "";
-      const dens = p.densities[0] || "";
-      const customs = p.customs.join(" ");
+      const ctx = buildTitleContext(p, {
+        brand: state.brand,
+        includeBrand: state.includeBrand,
+        smartBoost: true,
+        defaultMaterial: "100% Human Hair",
+        series: ""
+      });
+      const {
+        brand, style, styleNoWig, texture, parting, color, lengthSpec, density,
+        material, materialShort, useGlueless, bangsFeature, edgesFeature,
+        drawstringFeature, otherFeatures, customPhrase, fullLace, isAtomicStyle
+      } = ctx;
 
-      const hasBody = Boolean((color && color !== "Natural Black") || customs || texture || parting || styleNoWig);
-      const luvmeLeft = hasBody
-        ? cleanTitleAssembly([cleanTitleAssembly([color && color !== "Natural Black" ? color : "", customs, texture, parting, styleNoWig]) + " Wig", bangs])
-        : cleanTitleAssembly([fullLace || "HD Lace", "Wig", bangs]);
-      const brandSuf = brand ? ` - ${brand}` : "";
-      const drawS = draw.replace(/^with\s+/i, "");
-      const auditRights = hasBody
-        ? [
-            cleanTitleAssembly([hasGlue ? "Glueless" : "", fullLace, !fullLace ? drawS : "", matShort]),
-            cleanTitleAssembly([hasGlue ? "Glueless" : "", fullLace]),
-            cleanTitleAssembly([hasGlue ? "Glueless" : "", laceCompact]),
-            hasGlue ? "Glueless" : matShort
-          ]
-        : [
-            cleanTitleAssembly([hasGlue ? "Glueless" : "", drawS, matShort]),
-            cleanTitleAssembly([hasGlue ? "Glueless" : "", drawS]),
-            cleanTitleAssembly([hasGlue ? "Glueless" : "", matShort])
-          ];
-      const auditCands = [
-        ...auditRights.filter(Boolean).map(r => `${luvmeLeft} | ${r}${brandSuf}`),
-        ...auditRights.filter(Boolean).map(r => `${luvmeLeft} | ${r}`),
-        `${luvmeLeft}${brandSuf}`,
-        luvmeLeft
-      ].map(s => s.replace(/\s{2,}/g, " ").trim());
-      let luvmeRewrite = auditCands.find(c => c.length <= 70) || auditCands[auditCands.length - 1];
-      if (luvmeRewrite.length > 70) luvmeRewrite = luvmeRewrite.slice(0, 70).replace(/\s+\S*$/, "").replace(/[|\-,\s]+$/, "").trim();
-      const uniceRewrite = cleanTitleAssembly([brand, color && color !== "Natural Black" ? color : "", lenSpec, customs, texture, parting, styleNoWig, fullLace, hasGlue ? "Glueless" : "", matShort, "Wig", bangs, draw, dens, otherFeats.slice(0, 2).join(" ")]);
-      const nadulaRewrite = cleanTitleAssembly([brand, hasGlue ? "Wear and Go" : "", color, lenSpec, customs, texture, parting, styleNoWig, fullLace, hasGlue ? "Glueless" : "", mat, "Wig", bangs, draw, dens, hasGlue ? "Put On and Go" : "Ready to Wear", otherFeats.join(" "), "Beginner Friendly"]);
+      const auditPageTitle = buildStrategyPageTitle("luvme", ctx, state.pageTitleMode === "auto" ? "luvme" : state.pageTitleMode, state.pageTitleLimit);
+      const auditBrandPageTitle = buildStrategyPageTitle("unice", ctx, "brand_first", state.pageTitleLimit);
+      const auditMetaDesc = buildPolishedMetaDescriptions("unice", ctx, state.metaStyle)[0] || "";
+      const uniceRewrite = isAtomicStyle
+        ? cleanTitleAssembly([brand, edgesFeature, color && color !== "Natural Black" ? color : "", lengthSpec, customPhrase, texture, parting, useGlueless ? "Glueless" : "", style, materialShort, bangsFeature, drawstringFeature, density, otherFeatures.slice(0, 2).join(" ")])
+        : cleanTitleAssembly([brand, edgesFeature, color && color !== "Natural Black" ? color : "", lengthSpec, customPhrase, texture, parting, styleNoWig, fullLace, useGlueless ? "Glueless" : "", materialShort, "Wig", bangsFeature, drawstringFeature, density, otherFeatures.slice(0, 2).join(" ")]);
+      const nadulaRewrite = isAtomicStyle
+        ? cleanTitleAssembly([brand, useGlueless ? "Wear and Go" : "", edgesFeature, color, lengthSpec, customPhrase, texture, parting, useGlueless ? "Glueless" : "", style, material, bangsFeature, drawstringFeature, density, useGlueless ? "Put On and Go" : "Ready to Wear", otherFeatures.join(" "), "Beginner Friendly"])
+        : cleanTitleAssembly([brand, useGlueless ? "Wear and Go" : "", edgesFeature, color, lengthSpec, customPhrase, texture, parting, styleNoWig, fullLace, useGlueless ? "Glueless" : "", material, "Wig", bangsFeature, drawstringFeature, density, useGlueless ? "Put On and Go" : "Ready to Wear", otherFeatures.join(" "), "Beginner Friendly"]);
 
       const scoreColor = analysis.score >= 82 ? "text-[var(--success)]" : analysis.score >= 62 ? "text-[var(--warning)]" : "text-[var(--error)]";
 
@@ -2530,24 +3194,29 @@
         </div>
 
         <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-3">
-          <h3 class="text-sm font-semibold">一键大牌化重写（忠实保留原产品属性）</h3>
+          <h3 class="text-sm font-semibold">一键大牌化重写（产品标题 H1 与 Shopify Page Title / Meta 独立拆分）</h3>
           <div class="space-y-3">
             ${[
-              { label: "★ Shopify SEO Title 精简版（仿 Luvme 零截断）", text: luvmeRewrite },
-              { label: "独立站商品 H1 主标题（仿 UNice 品牌版）", text: uniceRewrite },
-              { label: "Google Shopping / 跨境长尾满配版（仿 Nadula）", text: nadulaRewrite }
+              { label: "★ Shopify Page Title 精简版（Luvme 风格 · 严格 ≤" + state.pageTitleLimit + "字）", text: auditPageTitle, limit: 70, kind: "pt" },
+              { label: "★ Shopify Page Title 品牌前置版（UNice 风格 · 严格 ≤" + state.pageTitleLimit + "字）", text: auditBrandPageTitle, limit: 70, kind: "pt" },
+              { label: "Shopify Meta Description 润色版（严格 ≤160字）", text: auditMetaDesc, limit: 160, kind: "meta" },
+              { label: "独立站商品 H1 主标题（仿 UNice 品牌版 · 不受 70 字限制）", text: uniceRewrite, limit: 0, kind: "h1" },
+              { label: "Google Shopping / 跨境长尾满配版（仿 Nadula）", text: nadulaRewrite, limit: 0, kind: "h1" }
             ].map(r => {
               const a = analyzeTitleKeywords(r.text);
+              const countLabel = r.limit
+                ? `${r.text.length}/${r.limit} 字符`
+                : `SEO ${a.score}分 · 预估月搜 ${formatExact(a.estReach)} · ${r.text.length} 字符`;
               return `
                 <div class="rounded-lg bg-[var(--background)] border border-[var(--card-border)] p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div class="space-y-1 min-w-0">
                     <div class="flex flex-wrap items-center gap-2 text-xs">
                       <span class="font-semibold text-[var(--foreground)]">${r.label}</span>
-                      <span class="font-mono text-[var(--success)]">SEO ${a.score}分 · 预估月搜 ${formatExact(a.estReach)} · ${r.text.length} 字符</span>
+                      <span class="status-pill ${r.limit ? "status-ok" : "status-info"}">${countLabel}</span>
                     </div>
-                    <div class="text-sm font-medium text-[var(--foreground)] break-words">${escapeHtml(r.text)}</div>
+                    <div class="text-sm font-medium ${r.kind === "pt" ? "text-[var(--link)]" : "text-[var(--foreground)]"} break-words">${escapeHtml(r.text)}</div>
                   </div>
-                  <button type="button" class="audit-copy-btn px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium shrink-0 cursor-pointer" data-copy="${escapeHtml(r.text)}">复制此版</button>
+                  <button type="button" class="audit-copy-btn px-3 py-1.5 rounded-lg ${r.kind === "pt" ? "btn-page-title-copy font-semibold" : "bg-[var(--primary)] text-[var(--primary-foreground)] font-medium"} text-xs shrink-0 cursor-pointer" data-copy="${escapeHtml(r.text)}">复制此版</button>
                 </div>
               `;
             }).join("")}
@@ -2559,6 +3228,13 @@
     // =========================================================================
     // 11. FAVORITES & CSV IMPORT/EXPORT
     // =========================================================================
+    function syncKeywordCountBadges() {
+      const n = KEYWORDS.length;
+      const h = document.getElementById("header-kw-count");
+      if (h) h.textContent = String(n);
+      const opt = document.getElementById("kw-cat-all-opt");
+      if (opt) opt.textContent = `全部分类 (${n} 词)`;
+    }
     function updateSavedCount() {
       document.getElementById("saved-count").textContent = String(state.savedTitles.length);
       try { localStorage.setItem("cynosure_wigseo_saved_v3", JSON.stringify(state.savedTitles)); } catch (e) {}
@@ -2571,28 +3247,31 @@
       }
       list.innerHTML = state.savedTitles.map((s, idx) => `
         <div class="rounded-lg bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5">
-          <div class="flex items-center justify-between gap-2 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
             <span class="font-semibold text-[var(--foreground)]">${escapeHtml(s.strategy)} · SEO ${s.score}分 · 月搜 ${formatExact(s.estReach)}</span>
-            <div class="flex items-center gap-2">
-              <button type="button" class="saved-copy text-[var(--link)] hover:underline cursor-pointer" data-idx="${idx}">复制</button>
+            <div class="flex items-center gap-2.5">
+              <button type="button" class="saved-copy text-[var(--foreground)] hover:underline cursor-pointer" data-idx="${idx}">复制产品标题</button>
+              ${s.pageTitle ? `<button type="button" class="saved-copy-pt text-[var(--link)] hover:underline cursor-pointer" data-idx="${idx}">复制 Page Title</button>` : ""}
               <button type="button" class="saved-del text-[var(--error)] hover:underline cursor-pointer" data-idx="${idx}">删除</button>
             </div>
           </div>
           <div class="text-sm font-medium text-[var(--foreground)]">${escapeHtml(s.title)}</div>
+          ${s.pageTitle ? `<div class="text-xs text-[var(--link)]"><strong class="text-[var(--foreground)]">Page Title (${s.pageTitle.length}/70)：</strong>${escapeHtml(s.pageTitle)}</div>` : ""}
+          ${s.metaDesc ? `<div class="text-xs text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)]">Meta (${s.metaDesc.length}/160)：</strong>${escapeHtml(s.metaDesc)}</div>` : ""}
           <div class="text-xs font-mono text-[var(--muted-foreground)]">/products/${escapeHtml(s.slug)}</div>
         </div>
       `).join("");
     }
     function exportSavedCSV() {
       if (state.savedTitles.length === 0) { showToast("暂无可导出的收藏标题"); return; }
-      const rows = [["Strategy", "SEO_Score", "Est_Monthly_Volume", "Product_Title", "URL_Slug", "Meta_Description"]];
-      state.savedTitles.forEach(s => rows.push([s.strategy, s.score, s.estReach, s.title, s.slug, s.metaDesc || ""]));
+      const rows = [["Strategy", "SEO_Score", "Est_Monthly_Volume", "Product_Title_H1", "Shopify_Page_Title", "Meta_Description", "URL_Slug"]];
+      state.savedTitles.forEach(s => rows.push([s.strategy, s.score, s.estReach, s.title, s.pageTitle || s.title.slice(0, 70), s.metaDesc || "", s.slug]));
       const csv = "\uFEFF" + rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\n");
       const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a"); a.href = url; a.download = "cynosure-seo-titles.csv"; a.click();
       URL.revokeObjectURL(url);
-      showToast("已导出 cynosure-seo-titles.csv");
+      showToast("已导出 cynosure-seo-titles.csv（含独立 Page Title 列）");
     }
     function importCSVData(text) {
       const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
@@ -2618,6 +3297,7 @@
         }
       }
       if (added + updated > 0) {
+        syncKeywordCountBadges();
         showToast(`导入成功：新增 ${added} 词，更新 ${updated} 词`);
         renderKeywordTable(); renderPKPanel(); generateSEOTitles();
         document.getElementById("modal-import").classList.add("hidden");
@@ -2659,7 +3339,7 @@
       if (tabBtn) { switchTab(tabBtn.dataset.tab); return; }
 
       const exampleBtn = e.target.closest(".example-btn");
-      if (exampleBtn) { setQueryAndRefresh(exampleBtn.dataset.query); showToast("已生成 5 套高搜索量标题"); return; }
+      if (exampleBtn) { setQueryAndRefresh(exampleBtn.dataset.query); showToast("已生成 5 套产品标题与独立 Page Title"); return; }
 
       const addonPill = e.target.closest(".addon-pill");
       if (addonPill) {
@@ -2677,21 +3357,61 @@
       if (drawerChip) { toggleTermInQuery(drawerChip.dataset.kw); return; }
 
       const serpTrig = e.target.closest(".select-serp-trigger");
-      if (serpTrig) { state.activeSerpIdx = Number(serpTrig.dataset.idx); renderGeneratorOutputs(parseUserQuery(state.query), state.smartBoost); return; }
+      if (serpTrig) {
+        state.activeSerpIdx = Number(serpTrig.dataset.idx);
+        const s = parseUserQuery(state.query);
+        const useG = s.wears.some(w => /glueless/i.test(w)) || (state.smartBoost && s.impliedGlueless);
+        renderGeneratorOutputs(s, useG);
+        return;
+      }
 
       const copyTitleBtn = e.target.closest(".btn-copy-title");
-      if (copyTitleBtn) { const item = state.generatedTitles[Number(copyTitleBtn.dataset.idx)]; if (item) copyText(item.title, "已复制产品标题"); return; }
+      if (copyTitleBtn) {
+        const item = state.generatedTitles[Number(copyTitleBtn.dataset.idx)];
+        if (item) copyText(item.title, `已复制产品标题 H1（${item.title.length} 字符）`);
+        return;
+      }
+
+      const copyPageTitleBtn = e.target.closest(".btn-copy-page-title");
+      if (copyPageTitleBtn) {
+        const item = state.generatedTitles[Number(copyPageTitleBtn.dataset.idx)];
+        if (item) {
+          const eff = getEffectiveListing(item);
+          copyText(eff.pageTitle, `已复制 Shopify Page Title（${eff.pageTitle.length}/70 字符）`);
+        }
+        return;
+      }
 
       const copyMetaBtn = e.target.closest(".btn-copy-meta");
-      if (copyMetaBtn) { const item = state.generatedTitles[Number(copyMetaBtn.dataset.idx)]; if (item) copyText(item.metaDesc, "已复制 Shopify Meta Description"); return; }
+      if (copyMetaBtn) {
+        const item = state.generatedTitles[Number(copyMetaBtn.dataset.idx)];
+        if (item) {
+          const eff = getEffectiveListing(item);
+          copyText(eff.metaDesc, `已复制 Meta Description（${eff.metaDesc.length}/160 字符）`);
+        }
+        return;
+      }
 
       const copyUrlBtn = e.target.closest(".btn-copy-url");
-      if (copyUrlBtn) { const item = state.generatedTitles[Number(copyUrlBtn.dataset.idx)]; if (item) copyText(item.slug, "已复制 Shopify URL Handle"); return; }
+      if (copyUrlBtn) {
+        const item = state.generatedTitles[Number(copyUrlBtn.dataset.idx)];
+        if (item) {
+          const eff = getEffectiveListing(item);
+          copyText(eff.slug, "已复制 Shopify URL Handle");
+        }
+        return;
+      }
 
       const copyKitBtn = e.target.closest(".btn-copy-kit");
       if (copyKitBtn) {
         const item = state.generatedTitles[Number(copyKitBtn.dataset.idx)];
-        if (item) copyText(`SEO Title: ${item.title}\nURL Slug: /products/${item.slug}\nMeta Description: ${item.metaDesc}\nSEO Tags: ${item.tags.join(", ")}`, "已复制完整 SEO 上架包");
+        if (item) {
+          const eff = getEffectiveListing(item);
+          copyText(
+            `Product Title (H1): ${item.title}\nShopify Page Title (${eff.pageTitle.length}/70): ${eff.pageTitle}\nMeta Description (${eff.metaDesc.length}/160): ${eff.metaDesc}\nURL Handle: /products/${eff.slug}\nSEO Tags: ${item.tags.join(", ")}`,
+            "已复制完整 SEO 上架包（含产品标题与独立 Page Title）"
+          );
+        }
         return;
       }
 
@@ -2699,11 +3419,23 @@
       if (saveBtn) {
         const item = state.generatedTitles[Number(saveBtn.dataset.idx)];
         if (!item) return;
+        const eff = getEffectiveListing(item);
         const existsIdx = state.savedTitles.findIndex(s => s.title === item.title);
         if (existsIdx >= 0) { state.savedTitles.splice(existsIdx, 1); showToast("已取消收藏"); }
-        else { state.savedTitles.unshift({ strategy: item.strategy, title: item.title, slug: item.slug, score: item.score, estReach: item.estReach, metaDesc: item.metaDesc }); showToast("已收藏到备选标题库"); }
+        else {
+          state.savedTitles.unshift({
+            strategy: item.strategy,
+            title: item.title,
+            pageTitle: eff.pageTitle,
+            slug: eff.slug,
+            score: item.score,
+            estReach: item.estReach,
+            metaDesc: eff.metaDesc
+          });
+          showToast("已收藏到备选标题库（含 Page Title）");
+        }
         updateSavedCount();
-        generateSEOTitles();
+        generateSEOTitles(true);
         return;
       }
 
@@ -2750,6 +3482,7 @@
         KEYWORDS.unshift({ kw, zh: "长尾推算词（已加入词库）", vol, kd, cpc, trend: 30, cat: kw.includes("bob") ? "bob" : kw.includes("glueless") || kw.includes("drawstring") ? "glueless" : kw.includes("lace") ? "lace" : "material", pos: "精准长尾位", intent: "自定义推算", spark: [vol*0.75,vol*0.8,vol*0.82,vol*0.85,vol*0.88,vol*0.9,vol*0.92,vol*0.95,vol*0.97,vol,vol*1.03,vol] });
         if (state.pkList.length >= 5) state.pkList.pop();
         state.pkList.unshift(kw);
+        syncKeywordCountBadges();
         renderPKPanel(); renderKeywordTable();
         showToast(`已将 "${kw}" 加入词库与 PK 对比台`);
         return;
@@ -2773,12 +3506,14 @@
       if (auditSample) { document.getElementById("audit-input").value = auditSample.dataset.title; runTitleAudit(); return; }
 
       const auditCopy = e.target.closest(".audit-copy-btn");
-      if (auditCopy) { copyText(auditCopy.dataset.copy, "已复制优化后的标题"); return; }
+      if (auditCopy) { copyText(auditCopy.dataset.copy, "已复制优化后的文案"); return; }
 
       const savedCopy = e.target.closest(".saved-copy");
-      if (savedCopy) { const s = state.savedTitles[Number(savedCopy.dataset.idx)]; if (s) copyText(s.title, "已复制标题"); return; }
+      if (savedCopy) { const s = state.savedTitles[Number(savedCopy.dataset.idx)]; if (s) copyText(s.title, "已复制产品标题"); return; }
+      const savedCopyPt = e.target.closest(".saved-copy-pt");
+      if (savedCopyPt) { const s = state.savedTitles[Number(savedCopyPt.dataset.idx)]; if (s && s.pageTitle) copyText(s.pageTitle, "已复制 Page Title"); return; }
       const savedDel = e.target.closest(".saved-del");
-      if (savedDel) { state.savedTitles.splice(Number(savedDel.dataset.idx), 1); updateSavedCount(); renderSavedModal(); generateSEOTitles(); return; }
+      if (savedDel) { state.savedTitles.splice(Number(savedDel.dataset.idx), 1); updateSavedCount(); renderSavedModal(); generateSEOTitles(true); return; }
     });
 
     // Direct input listeners
@@ -2787,7 +3522,7 @@
       if (state.drawerOpen) renderAttributeDrawer();
       generateSEOTitles();
     });
-    document.getElementById("btn-generate").addEventListener("click", () => { generateSEOTitles(); showToast("已刷新 5 套高搜索量标题"); });
+    document.getElementById("btn-generate").addEventListener("click", () => { generateSEOTitles(); showToast("已刷新 5 套产品标题与独立 Page Title"); });
     document.getElementById("btn-clear-input").addEventListener("click", () => { setQueryAndRefresh(""); document.getElementById("main-keyword-input").focus(); });
     document.getElementById("btn-toggle-drawer").addEventListener("click", () => {
       state.drawerOpen = !state.drawerOpen;
@@ -2800,6 +3535,86 @@
     document.getElementById("toggle-smart-boost").addEventListener("change", e => { state.smartBoost = e.target.checked; generateSEOTitles(); });
     document.getElementById("input-material").addEventListener("change", e => { state.defaultMaterial = e.target.value; generateSEOTitles(); });
     document.getElementById("input-series").addEventListener("change", e => { state.series = e.target.value; generateSEOTitles(); });
+
+    // Dedicated Shopify Page Title & Meta Controls
+    document.getElementById("select-page-title-mode").addEventListener("change", e => {
+      state.pageTitleMode = e.target.value;
+      generateSEOTitles();
+    });
+    document.getElementById("select-page-title-limit").addEventListener("change", e => {
+      state.pageTitleLimit = Number(e.target.value) || 70;
+      generateSEOTitles();
+    });
+    document.getElementById("select-meta-style").addEventListener("change", e => {
+      state.metaStyle = e.target.value;
+      generateSEOTitles();
+    });
+
+    // Interactive Shopify Search Engine Listing Live Editor
+    document.getElementById("editor-page-title").addEventListener("input", e => {
+      const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
+      if (!item) return;
+      const cleaned = e.target.value.replace(/[\r\n]+/g, " ");
+      if (cleaned !== e.target.value) e.target.value = cleaned;
+      state.editorOverrides[item.id] = { ...(state.editorOverrides[item.id] || {}), pageTitle: cleaned };
+      renderShopifyEditor();
+      renderSerpPreview();
+      updateActiveCardListingDOM();
+    });
+    document.getElementById("editor-meta-desc").addEventListener("input", e => {
+      const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
+      if (!item) return;
+      const cleaned = e.target.value.replace(/[\r\n]+/g, " ");
+      if (cleaned !== e.target.value) e.target.value = cleaned;
+      state.editorOverrides[item.id] = { ...(state.editorOverrides[item.id] || {}), metaDesc: cleaned };
+      renderShopifyEditor();
+      renderSerpPreview();
+      updateActiveCardListingDOM();
+    });
+    document.getElementById("editor-url-slug").addEventListener("input", e => {
+      const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
+      if (!item) return;
+      state.editorOverrides[item.id] = { ...(state.editorOverrides[item.id] || {}), slug: e.target.value.replace(/^\/?products\//i, "") };
+      renderShopifyEditor();
+      renderSerpPreview();
+      updateActiveCardListingDOM();
+    });
+    document.getElementById("btn-editor-copy-pt").addEventListener("click", () => {
+      const val = document.getElementById("editor-page-title").value;
+      copyText(val, `已复制 Page Title（${val.length}/70 字符）`);
+    });
+    document.getElementById("btn-editor-copy-meta").addEventListener("click", () => {
+      const val = document.getElementById("editor-meta-desc").value;
+      copyText(val, `已复制 Meta Description（${val.length}/160 字符）`);
+    });
+    document.getElementById("btn-editor-copy-slug").addEventListener("click", () => {
+      const val = document.getElementById("editor-url-slug").value;
+      copyText(val, "已复制 Shopify URL Handle");
+    });
+    document.getElementById("btn-editor-cycle-meta").addEventListener("click", () => {
+      const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
+      if (!item || !item.metaVariants || item.metaVariants.length < 2) {
+        showToast("当前已展示最佳润色版本");
+        return;
+      }
+      item.metaVariantIdx = ((item.metaVariantIdx || 0) + 1) % item.metaVariants.length;
+      const nextMeta = item.metaVariants[item.metaVariantIdx];
+      state.editorOverrides[item.id] = { ...(state.editorOverrides[item.id] || {}), metaDesc: nextMeta };
+      renderShopifyEditor();
+      renderSerpPreview();
+      updateActiveCardListingDOM();
+      showToast(`已切换润色句式 ${item.metaVariantIdx + 1}/${item.metaVariants.length}（${nextMeta.length}/160 字符）`);
+    });
+    document.getElementById("btn-editor-reset").addEventListener("click", () => {
+      const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
+      if (!item) return;
+      delete state.editorOverrides[item.id];
+      item.metaVariantIdx = 0;
+      renderShopifyEditor();
+      renderSerpPreview();
+      updateActiveCardListingDOM();
+      showToast("已还原为系统推荐的 Page Title 与 Meta 描述");
+    });
 
     document.getElementById("serp-desktop").addEventListener("click", () => {
       state.serpMode = "desktop";
@@ -2841,10 +3656,14 @@
     // =========================================================================
     // 13. INITIALIZE
     // =========================================================================
+    syncKeywordCountBadges();
     document.getElementById("main-keyword-input").value = state.query;
     document.getElementById("input-brand").value = state.brand;
     document.getElementById("input-material").value = state.defaultMaterial;
     document.getElementById("input-series").value = state.series;
+    document.getElementById("select-page-title-mode").value = state.pageTitleMode;
+    document.getElementById("select-page-title-limit").value = String(state.pageTitleLimit);
+    document.getElementById("select-meta-style").value = state.metaStyle;
     updateSavedCount();
     generateSEOTitles();
     renderPKPanel();
