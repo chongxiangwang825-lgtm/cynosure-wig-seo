@@ -294,10 +294,10 @@
           </div>
           <div class="min-w-0">
             <h1 class="text-base sm:text-lg font-semibold tracking-tight leading-tight truncate">
-              Cynosure WigSEO Studio <span class="text-xs font-normal text-[var(--muted-foreground)] ml-1.5 hidden sm:inline">全品类假发新品 Google SEO 命名工作台</span>
+              Cynosure WigSEO Studio <span class="px-1.5 py-0.5 text-xs font-mono rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] ml-1.5">v2.1</span> <span class="text-xs font-normal text-[var(--muted-foreground)] ml-1.5 hidden sm:inline">Shopify 70/160 精准适配 · 全品类假发 SEO 工作台</span>
             </h1>
             <p class="text-xs text-[var(--muted-foreground)] truncate">
-              结合 US Google 搜索量 · 黑人女性真实搜法 · UNice / Nadula / Luvme 头部公式 · 内置 202 词库
+              结合 US Google 搜索量 · 黑人女性真实搜法 · UNice / Nadula / Luvme 头部公式 · 内置 203 词库
             </p>
           </div>
         </div>
@@ -432,6 +432,8 @@
           <span class="text-[var(--muted-foreground)]">快速测试不同新品词：</span>
           <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer font-medium"
             data-query="8×5 pre cut lace with drawstring cap">8×5 pre cut lace with drawstring cap</button>
+          <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
+            data-query="water wave, left c part, bob wig, 8x5 pre cut hd lace, drawstring cap, pre bleached knots, 220% density, 12-18 inch">水波纹左C分缝 Bob 8×5</button>
           <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
             data-query="short bob wig, straight, 13x4 hd lace, glueless, 12 inch">经典短波波 Bob</button>
           <button type="button" class="example-btn chip-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] cursor-pointer"
@@ -1126,13 +1128,20 @@
       { slot: "feature", canonical: "Pre-Everything", patterns: ["pre-everything", "pre everything", "全预加工"] },
       { slot: "feature", canonical: "Melted Hairline", patterns: ["melted hairline", "seamless melt", "skin melt", "融肤发际线"] },
       { slot: "feature", canonical: "Bust Down", patterns: ["bust down", "中分垂顺"] },
-      { slot: "feature", canonical: "Side Part", patterns: ["side part", "偏分", "侧分"] },
-      { slot: "feature", canonical: "Middle Part", patterns: ["middle part", "中分"] },
-      { slot: "feature", canonical: "Free Part", patterns: ["free part", "任意分缝"] },
       { slot: "feature", canonical: "Layered", patterns: ["layered cut", "layered", "层次剪", "层次感", "层次"] },
       { slot: "feature", canonical: "Beginner Friendly", patterns: ["beginner friendly", "for beginners", "no skills needed", "新手友好", "新手"] },
       { slot: "feature", canonical: "Realistic Hairline", patterns: ["realistic hairline", "natural hairline", "逼真发际线", "自然发际线"] },
-      { slot: "feature", canonical: "Breathable Cap", patterns: ["breathable cap", "breathable", "透气网帽", "透气"] }
+      { slot: "feature", canonical: "Breathable Cap", patterns: ["breathable cap", "breathable", "透气网帽", "透气"] },
+
+      // Parting (placed naturally after texture and before style/wig)
+      { slot: "parting", canonical: "Left C Part", patterns: ["left c part", "left c-part", "left side c part", "左c分缝", "左c缝", "左偏c分缝"] },
+      { slot: "parting", canonical: "Right C Part", patterns: ["right c part", "right c-part", "right side c part", "右c分缝", "右c缝", "右偏c分缝"] },
+      { slot: "parting", canonical: "C Part", patterns: ["c part", "c-part", "c型分缝", "c分缝"] },
+      { slot: "parting", canonical: "Left Side Part", patterns: ["left side part", "左偏分", "左侧分"] },
+      { slot: "parting", canonical: "Right Side Part", patterns: ["right side part", "右偏分", "右侧分"] },
+      { slot: "parting", canonical: "Side Part", patterns: ["side part", "偏分", "侧分"] },
+      { slot: "parting", canonical: "Middle Part", patterns: ["middle part", "中分"] },
+      { slot: "parting", canonical: "Free Part", patterns: ["free part", "任意分缝"] }
     ];
 
     const ATTRIBUTE_DRAWER_GROUPS = [
@@ -1157,12 +1166,13 @@
         { kw: "Yaki Straight", vol: "22.2K ↑47%" }, { kw: "Burmese Curly", vol: "14.8K ↑94%" },
         { kw: "Wet and Wavy", vol: "33.1K" }, { kw: "Silk Press Straight", vol: "9.9K ↑62%" }
       ]},
-      { title: "高转化工艺卖点", items: [
+      { title: "高转化工艺卖点 &amp; 分缝", items: [
         { kw: "Glueless", vol: "135K ↑64%" }, { kw: "Wear and Go", vol: "33.1K ↑72%" },
         { kw: "Pre-Cut Lace", vol: "18.1K ↑49%" }, { kw: "Pre-Bleached Knots", vol: "12.1K ↑55%" },
         { kw: "Pre-Plucked", vol: "18.1K" }, { kw: "Tiny Knots", vol: "5.4K ↑71%" },
-        { kw: "with Bangs", vol: "60.5K" }, { kw: "Beginner Friendly", vol: "14.8K" },
-        { kw: "Melted Hairline", vol: "8.1K" }, { kw: "4C Edges", vol: "14.8K (可选特色)" }
+        { kw: "Left C Part", vol: "C型偏分" }, { kw: "Side Part", vol: "18.1K" },
+        { kw: "Middle Part", vol: "14.8K" }, { kw: "with Bangs", vol: "60.5K" },
+        { kw: "Beginner Friendly", vol: "14.8K" }, { kw: "4C Edges", vol: "14.8K (可选特色)" }
       ]},
       { title: "流行发色 / 色号", items: [
         { kw: "Natural Black", vol: "14.8K" }, { kw: "Honey Blonde Highlight", vol: "14.8K" },
@@ -1173,10 +1183,10 @@
       ]},
       { title: "长度 / 密度", items: [
         { kw: "10 Inch", vol: "8.1K" }, { kw: "12 Inch", vol: "12.1K" },
-        { kw: "14 Inch", vol: "9.9K" }, { kw: "16 Inch", vol: "14.8K" },
-        { kw: "20 Inch", vol: "18.1K" }, { kw: "24 Inch", vol: "22.2K" },
-        { kw: "30 Inch", vol: "33.1K" }, { kw: "180% Density", vol: "14.8K" },
-        { kw: "200% Density", vol: "9.9K" }, { kw: "220% Density", vol: "8.1K" },
+        { kw: "12-18 Inch", vol: "区间尺码" }, { kw: "14 Inch", vol: "9.9K" },
+        { kw: "16 Inch", vol: "14.8K" }, { kw: "20 Inch", vol: "18.1K" },
+        { kw: "24 Inch", vol: "22.2K" }, { kw: "30 Inch", vol: "33.1K" },
+        { kw: "180% Density", vol: "14.8K" }, { kw: "220% Density", vol: "8.1K" },
         { kw: "250% Density", vol: "18.1K" }
       ]}
     ];
@@ -1382,7 +1392,7 @@
     function parseUserQuery(rawInput) {
       const raw = normalizeInputText(rawInput);
       const slots = {
-        styles: [], textures: [], laces: [], colors: [], wears: [],
+        styles: [], textures: [], partings: [], laces: [], colors: [], wears: [],
         materials: [], features: [], lengths: [], densities: [],
         customs: [], upgrades: [], badges: [], impliedGlueless: false
       };
@@ -1399,7 +1409,20 @@
         let remainder = seg;
         let remLower = remainder.toLowerCase();
 
-        // Extract length (e.g. 12寸, 24 inch, 20", 14in)
+        // Extract length ranges first (e.g. 12-18 inch, 12-18", 12~18寸)
+        const lenRangeRegex = /(\d{1,2})\s*[-–~]\s*(\d{1,2})\s*(寸|inches|inch|in\b|")/gi;
+        let lrm;
+        while ((lrm = lenRangeRegex.exec(remainder)) !== null) {
+          const val = `${lrm[1]}-${lrm[2]} Inch`;
+          if (!slots.lengths.includes(val)) {
+            slots.lengths.push(val);
+            slots.badges.push({ label: val, slot: "长度", raw: lrm[0] });
+          }
+        }
+        remainder = remainder.replace(lenRangeRegex, " ");
+        remLower = remainder.toLowerCase();
+
+        // Extract single length (e.g. 12寸, 24 inch, 20", 14in)
         const lenRegex = /(\d{1,2})\s*(寸|inches|inch|in\b|")/gi;
         let lm;
         while ((lm = lenRegex.exec(remainder)) !== null) {
@@ -1451,6 +1474,7 @@
             const bucketMap = {
               style: { arr: slots.styles, name: "款式" },
               texture: { arr: slots.textures, name: "纹理" },
+              parting: { arr: slots.partings, name: "分缝" },
               lace: { arr: slots.laces, name: "蕾丝/网帽" },
               color: { arr: slots.colors, name: "颜色" },
               wear: { arr: slots.wears, name: "佩戴卖点" },
@@ -1482,12 +1506,15 @@
         }
       }
 
-      // Deduplicate nested styles / textures / colors / laces / features
+      // Deduplicate nested styles / textures / partings / colors / laces / features
       if (slots.styles.length > 1) {
         slots.styles = slots.styles.filter((s, _, arr) => !arr.some(o => o !== s && o.toLowerCase().includes(s.toLowerCase().replace(/\s+wig$/i, ""))));
       }
       if (slots.textures.length > 1) {
         slots.textures = slots.textures.filter((t, _, arr) => !arr.some(o => o !== t && o.toLowerCase().includes(t.toLowerCase())));
+      }
+      if (slots.partings.length > 1) {
+        slots.partings = slots.partings.filter((p, _, arr) => !arr.some(o => o !== p && o.toLowerCase().includes(p.toLowerCase())));
       }
       if (slots.colors.length > 1) {
         slots.colors = slots.colors.filter((c, _, arr) => !arr.some(o => o !== c && o.toLowerCase().includes(c.toLowerCase())));
@@ -1529,7 +1556,7 @@
           const kwTokens = kw.split(" ").filter(t => t !== "for" && t !== "with" && t !== "and");
           if (kwTokens.length >= 2 && kwTokens.every(t => {
             const ts = t.endsWith("s") && t !== "glueless" && t !== "bangs" && t !== "knots" && t !== "edges" ? t.slice(0, -1) : t;
-            return words.has(t) || words.has(ts) || lower.includes(t);
+            return words.has(t) || words.has(ts) || (t.length >= 4 && lower.includes(t));
           })) {
             matchType = "broad";
           }
@@ -1619,6 +1646,7 @@
       const style = slots.styles[0] || "";
       const styleNoWig = style.replace(/\s+Wigs?$/i, "").trim();
       const texture = slots.textures[0] || "";
+      const parting = slots.partings[0] || "";
       const lace = slots.laces[0] || "";
       const color = slots.colors[0] || "";
       const lengthSpec = slots.lengths[0] || "";
@@ -1644,38 +1672,91 @@
         ? (preCutFeature && !/pre-cut/i.test(lace) ? `${lace} ${preCutFeature}` : lace)
         : preCutFeature;
 
-      // Did user enter style/texture/color, or ONLY lace/cap specs (like "8×5 pre cut lace with drawstring cap")?
-      const hasBodyStyle = Boolean(edgesFeature || (color && color !== "Natural Black") || customPhrase || texture || styleNoWig);
+      // Did user enter style/texture/color/parting, or ONLY lace/cap specs (like "8×5 pre cut lace with drawstring cap")?
+      const hasBodyStyle = Boolean(edgesFeature || (color && color !== "Natural Black") || customPhrase || texture || parting || styleNoWig);
 
-      // Build Strategy 1: Luvme-Style Google SERP Zero-Truncation High-CTR Meta Title (<= 65 chars target)
+      // Build Strategy 1: Luvme-Style Shopify Page Title (Strict <= 70 chars cap for Shopify Search engine listing)
+      const brandSuffix = brand ? ` - ${brand}` : "";
+      const drawShort = drawstringFeature ? drawstringFeature.replace(/^with\s+/i, "") : "";
+      const drawCompact = drawShort.replace(/\s+Cap$/i, "").trim();
+      const laceCompact = fullLace
+        .replace(/\bPre-Cut\s+HD\s+Lace\b/i, "HD Lace")
+        .replace(/\bPre-Cut\s+Lace\b/i, "Lace")
+        .replace(/\bHD\s+Lace\s+(Front|Frontal|Closure)\b/i, "HD Lace")
+        .replace(/\bLace\s+(Front|Frontal|Closure)\b/i, "Lace")
+        .replace(/\s{2,}/g, " ").trim();
+
       let luvmeLeft = "";
-      let luvmeRight = "";
+      let luvmeLeftCompact = "";
+      const rightCandidates = [];
+
       if (hasBodyStyle) {
         const coreParts = [
           edgesFeature,
           color && color !== "Natural Black" ? color : "",
           customPhrase,
           texture && !styleNoWig.toLowerCase().includes(texture.toLowerCase()) ? texture : "",
+          parting,
           styleNoWig
         ];
         const base = cleanTitleAssembly(coreParts);
         luvmeLeft = cleanTitleAssembly([/\bwig$/i.test(base) ? base : `${base} Wig`, bangsFeature]);
-        luvmeRight = cleanTitleAssembly([
-          useGlueless ? "Glueless" : "",
-          fullLace,
-          !fullLace ? drawstringFeature : "",
-          (!fullLace && !drawstringFeature) ? materialShort : (fullLace.length < 18 && drawstringFeature ? drawstringFeature.replace(/^with\s+/i, "") : materialShort)
-        ]);
+
+        const coreCompact = cleanTitleAssembly([
+          edgesFeature,
+          color && color !== "Natural Black" ? color : "",
+          texture && !styleNoWig.toLowerCase().includes(texture.toLowerCase()) ? texture : "",
+          styleNoWig
+        ]) || base;
+        luvmeLeftCompact = cleanTitleAssembly([/\bwig$/i.test(coreCompact) ? coreCompact : `${coreCompact} Wig`, bangsFeature]);
+
+        if (!fullLace && drawShort) {
+          rightCandidates.push(cleanTitleAssembly([useGlueless ? "Glueless" : "", drawShort, materialShort]));
+        }
+        rightCandidates.push(
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", fullLace, drawShort || materialShort]),
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", fullLace, drawCompact || materialShort]),
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", fullLace]),
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", laceCompact, drawCompact]),
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", laceCompact]),
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", drawCompact || materialShort]),
+          useGlueless ? "Glueless" : (laceCompact || materialShort)
+        );
       } else {
         // Pure lace/cap spec input like "8×5 pre cut lace with drawstring cap"
         luvmeLeft = cleanTitleAssembly([fullLace || "HD Lace", "Wig", bangsFeature]);
-        luvmeRight = cleanTitleAssembly([
-          useGlueless ? "Glueless" : "",
-          drawstringFeature ? drawstringFeature.replace(/^with\s+/i, "") : "",
-          materialShort
-        ]);
+        luvmeLeftCompact = cleanTitleAssembly([laceCompact || "HD Lace", "Wig", bangsFeature]);
+        rightCandidates.push(
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", drawShort, materialShort]),
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", drawCompact, materialShort]),
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", drawShort]),
+          cleanTitleAssembly([useGlueless ? "Glueless" : "", materialShort]),
+          useGlueless ? "Glueless" : materialShort
+        );
       }
-      const luvmeTitle = `${luvmeLeft}${luvmeRight ? ` | ${luvmeRight}` : ""}${brand ? ` - ${brand}` : ""}`.replace(/\s{2,}/g, " ").trim();
+
+      const uniqRight = Array.from(new Set(rightCandidates.filter(Boolean)));
+      const luvmeCandidates = [];
+      for (const r of uniqRight) {
+        luvmeCandidates.push(`${luvmeLeft} | ${r}${brandSuffix}`.replace(/\s{2,}/g, " ").trim());
+      }
+      if (brandSuffix) {
+        for (const r of uniqRight) {
+          luvmeCandidates.push(`${luvmeLeft} | ${r}`.replace(/\s{2,}/g, " ").trim());
+        }
+      }
+      if (luvmeLeftCompact && luvmeLeftCompact !== luvmeLeft) {
+        for (const r of uniqRight) {
+          luvmeCandidates.push(`${luvmeLeftCompact} | ${r}${brandSuffix}`.replace(/\s{2,}/g, " ").trim());
+        }
+      }
+      luvmeCandidates.push(`${luvmeLeft}${brandSuffix}`.replace(/\s{2,}/g, " ").trim());
+      luvmeCandidates.push(luvmeLeft);
+
+      let luvmeTitle = luvmeCandidates.find(c => c.length <= 70) || luvmeCandidates[luvmeCandidates.length - 1];
+      if (luvmeTitle.length > 70) {
+        luvmeTitle = luvmeTitle.slice(0, 70).replace(/\s+\S*$/, "").replace(/[|\-,\s]+$/, "").trim();
+      }
 
       const isAtomicStyle = /^(half wig|flip over half wig|headband wig|v part wig|u part wig)$/i.test(style);
 
@@ -1683,12 +1764,12 @@
       const uniceTitle = isAtomicStyle
         ? cleanTitleAssembly([
             brand, series, edgesFeature, color && color !== "Natural Black" ? color : "",
-            lengthSpec, customPhrase, texture, useGlueless ? "Glueless" : "", style,
+            lengthSpec, customPhrase, texture, parting, useGlueless ? "Glueless" : "", style,
             materialShort, bangsFeature, drawstringFeature, density, otherFeatures.slice(0, 2).join(" ")
           ])
         : cleanTitleAssembly([
             brand, series, edgesFeature, color && color !== "Natural Black" ? color : "",
-            lengthSpec, customPhrase, texture, styleNoWig, fullLace,
+            lengthSpec, customPhrase, texture, parting, styleNoWig, fullLace,
             useGlueless ? "Glueless" : "", materialShort, "Wig",
             bangsFeature, drawstringFeature, density, otherFeatures.slice(0, 2).join(" ")
           ]);
@@ -1697,14 +1778,14 @@
       const nadulaTitle = isAtomicStyle
         ? cleanTitleAssembly([
             brand, useGlueless ? "Wear and Go" : "", edgesFeature, color, lengthSpec,
-            customPhrase, texture, useGlueless ? "Glueless" : "", style,
+            customPhrase, texture, parting, useGlueless ? "Glueless" : "", style,
             material || "100% Human Hair", bangsFeature, drawstringFeature, density,
             secondaryWear && secondaryWear !== "Wear and Go" ? secondaryWear : (useGlueless ? "Put On and Go" : "Ready to Wear"),
             otherFeatures.join(" "), !otherFeatures.includes("Beginner Friendly") ? "Beginner Friendly" : ""
           ])
         : cleanTitleAssembly([
             brand, useGlueless ? "Wear and Go" : "", edgesFeature, color, lengthSpec,
-            customPhrase, texture, styleNoWig, fullLace, useGlueless ? "Glueless" : "",
+            customPhrase, texture, parting, styleNoWig, fullLace, useGlueless ? "Glueless" : "",
             material || "100% Human Hair", "Wig", bangsFeature, drawstringFeature, density,
             secondaryWear && secondaryWear !== "Wear and Go" ? secondaryWear : (useGlueless ? "Put On and Go" : "Ready to Wear"),
             otherFeatures.join(" "), !otherFeatures.includes("Beginner Friendly") ? "Beginner Friendly" : ""
@@ -1712,8 +1793,8 @@
 
       // Build Strategy 4: Google Shopping / TikTok Shop High-Conversion Card Title
       const shopLeft = isAtomicStyle
-        ? cleanTitleAssembly([brand, edgesFeature, lengthSpec, color, customPhrase, texture, style, materialShort])
-        : cleanTitleAssembly([brand, edgesFeature, lengthSpec, color, customPhrase, texture, styleNoWig, fullLace, materialShort, "Wig"]);
+        ? cleanTitleAssembly([brand, edgesFeature, lengthSpec, color, customPhrase, texture, parting, style, materialShort])
+        : cleanTitleAssembly([brand, edgesFeature, lengthSpec, color, customPhrase, texture, parting, styleNoWig, fullLace, materialShort, "Wig"]);
       const shopBullets = [
         useGlueless ? (drawstringFeature ? `Glueless Wear & Go ${drawstringFeature}` : "Glueless Wear & Go") : drawstringFeature,
         bangsFeature ? bangsFeature.replace(/^with\s+/i, "") : "",
@@ -1726,14 +1807,14 @@
       // Build Strategy 5: Amazon / Black Women High-Volume Audience Search Title
       const amazonTitle = isAtomicStyle
         ? cleanTitleAssembly([
-            brand, edgesFeature, customPhrase, texture, useGlueless ? "Glueless" : "", style,
+            brand, edgesFeature, customPhrase, texture, parting, useGlueless ? "Glueless" : "", style,
             material || "100% Human Hair", isSynthetic ? "for Women" : "for Black Women",
             bangsFeature, drawstringFeature, color, lengthSpec, density,
             secondaryWear || (useGlueless ? "Ready to Wear" : ""), otherFeatures.join(" "),
             !otherFeatures.some(f => /hairline|plucked/i.test(f)) ? "Natural Looking" : ""
           ])
         : cleanTitleAssembly([
-            brand, edgesFeature, customPhrase, texture, styleNoWig, fullLace,
+            brand, edgesFeature, customPhrase, texture, parting, styleNoWig, fullLace,
             useGlueless ? "Glueless" : "", material || "100% Human Hair",
             isSynthetic ? "Wigs for Women" : "Wigs for Black Women",
             bangsFeature, drawstringFeature, color, lengthSpec, density,
@@ -1748,10 +1829,10 @@
         {
           id: "luvme",
           strategy: "Google 首屏高点击版（仿 Luvme 极简公式）",
-          badge: "★ 最推荐填 Shopify SEO Title",
-          why: "把你新品最高搜索意图的词顶在第 1 字符，竖线 | 分隔免胶与网帽核心卖点、品牌后置，Google 自然搜索零截断、点击率最高。",
+          badge: "★ 最推荐填 Shopify Page Title (≤70字)",
+          why: "严格控制在 Shopify 70 字符上限内！把新品最高搜索意图的词顶在第 1 字符，竖线 | 分隔免胶与蕾丝卖点、品牌后置，Google 自然搜索零截断、点击率最高。",
           title: luvmeTitle,
-          slug: toSlug(`${edgesFeature} ${color} ${customPhrase} ${texture} ${slugStyle} ${fullLace} ${useGlueless ? "glueless" : ""} ${drawstringFeature} ${materialShort} ${slugEndWig}`)
+          slug: toSlug(`${edgesFeature} ${color} ${customPhrase} ${texture} ${parting} ${slugStyle} ${fullLace} ${useGlueless ? "glueless" : ""} ${drawShort} ${materialShort} ${slugEndWig}`)
         },
         {
           id: "unice",
@@ -1759,7 +1840,7 @@
           badge: "推荐作独立站商品 H1 主标题",
           why: "英语表达地道流畅，品牌名 + 核心规格 + 材质 + 卖点一气呵成，最适合商品详情页展示与社媒达人种草回搜。",
           title: uniceTitle,
-          slug: toSlug(`${brand} ${edgesFeature} ${color} ${texture} ${slugStyle} ${fullLace} ${useGlueless ? "glueless" : ""} ${drawstringFeature} ${materialShort} ${slugEndWig}`)
+          slug: toSlug(`${brand} ${edgesFeature} ${color} ${texture} ${parting} ${slugStyle} ${fullLace} ${useGlueless ? "glueless" : ""} ${drawShort} ${materialShort} ${slugEndWig}`)
         },
         {
           id: "nadula",
@@ -1775,7 +1856,7 @@
           badge: "适合购物广告 & TikTok Shop",
           why: "前 70 字符精准曝光品牌、规格、蕾丝与材质，后半段用逗号列出防滑抽绳、新手即戴等下单刺激点，瀑布流卡片转化率更高。",
           title: shopTitle,
-          slug: toSlug(`${shopLeft} ${drawstringFeature} ${useGlueless ? "glueless" : ""}`)
+          slug: toSlug(`${shopLeft} ${drawShort} ${useGlueless ? "glueless" : ""}`)
         },
         {
           id: "amazon",
@@ -1783,14 +1864,38 @@
           badge: "精准命中 Wigs for Black Women (40.5K/月)",
           why: "显式融入黑人女性高频过滤词「Wigs for Black Women」，精准避开白人化纤假发竞品干扰，在平台搜索和 Google 长尾查询中转化更准。",
           title: amazonTitle,
-          slug: toSlug(`${texture} ${slugStyle} ${fullLace} ${drawstringFeature} ${materialShort} ${slugEndWig}`)
+          slug: toSlug(`${texture} ${parting} ${slugStyle} ${fullLace} ${drawShort} ${materialShort} ${slugEndWig}`)
         }
       ];
 
       state.generatedTitles = rawList.map(item => {
         const analysis = analyzeTitleKeywords(item.title);
-        const descAttrs = [material || "100% human hair", fullLace, drawstringFeature, useGlueless ? "true glueless wear-and-go comfort" : "easy everyday styling", density].filter(Boolean).join(", ");
-        const metaDesc = `Shop ${item.title}. Crafted with ${descAttrs} for a secure, breathable fit and seamless melted hairline — designed for Black women seeking effortless everyday beauty.`;
+        const coreDescBase = isAtomicStyle
+          ? cleanTitleAssembly([brand, useGlueless ? "Glueless" : "", edgesFeature, color, customPhrase, texture, parting, materialShort, style])
+          : cleanTitleAssembly([brand, useGlueless ? "Glueless" : "", edgesFeature, color, customPhrase, texture, parting, styleNoWig || "", fullLace, materialShort, "Wig"]);
+        const extraParts = [
+          drawShort,
+          density,
+          lengthSpec,
+          ...otherFeatures.slice(0, 2),
+          "seamless melt & beginner-friendly wear"
+        ].filter(Boolean);
+        let metaDesc = `Shop ${coreDescBase}.`.replace(/\s{2,}/g, " ").trim();
+        const keptExtras = [];
+        for (const ep of extraParts) {
+          const next = `Shop ${coreDescBase}. Features ${[...keptExtras, ep].join(", ")}.`.replace(/\s{2,}/g, " ").trim();
+          if (next.length <= 158) {
+            keptExtras.push(ep);
+            metaDesc = next;
+          }
+        }
+        if (!keptExtras.some(e => /beginner-friendly/i.test(e))) {
+          const shortClose = `Shop ${coreDescBase}. Features ${[...keptExtras, "beginner-friendly wear"].join(", ")}.`.replace(/\s{2,}/g, " ").trim();
+          if (shortClose.length <= 158) metaDesc = shortClose;
+        }
+        if (metaDesc.length > 158) {
+          metaDesc = metaDesc.slice(0, 157).replace(/\s+\S*$/, "").replace(/[.,\s]+$/, "") + ".";
+        }
         const tags = Array.from(new Set([
           ...analysis.matched.slice(0, 8).map(m => m.kw),
           useGlueless ? "glueless wig" : "human hair wig"
@@ -1944,8 +2049,12 @@
       document.getElementById("generated-results").innerHTML = state.generatedTitles.map((item, idx) => {
         const isSelected = idx === state.activeSerpIdx;
         const isSaved = state.savedTitles.some(s => s.title === item.title);
-        const lenStatus = item.len <= 68
-          ? { text: `${item.len} 字符 · SERP 零截断`, cls: "text-[var(--success)]" }
+        const lenStatus = item.id === "luvme"
+          ? (item.len <= 70
+              ? { text: `${item.len}/70 字符 · Shopify 完美适配`, cls: "text-[var(--success)]" }
+              : { text: `${item.len}/70 字符 · 略超建议微调`, cls: "text-[var(--warning)]" })
+          : item.len <= 70
+          ? { text: `${item.len}/70 字符 · SERP 零截断`, cls: "text-[var(--success)]" }
           : item.len <= 130
           ? { text: `${item.len} 字符 · 长尾覆盖佳`, cls: "text-[var(--link)]" }
           : { text: `${item.len} 字符 · 适合平台/Shopping`, cls: "text-[var(--warning)]" };
@@ -1965,7 +2074,12 @@
 
             <div class="rounded-lg bg-[var(--background)] border border-[var(--card-border)] p-3.5 cursor-pointer hover:border-[var(--primary)]/50 transition select-serp-trigger" data-idx="${idx}">
               <div class="text-sm sm:text-base font-semibold leading-snug text-[var(--foreground)] break-words">${escapeHtml(item.title)}</div>
-              <div class="mt-2 text-xs text-[var(--muted-foreground)] font-mono break-all">URL: /products/${escapeHtml(item.slug)}</div>
+              <div class="mt-2 text-xs text-[var(--muted-foreground)] font-mono break-all">
+                <span class="font-semibold text-[var(--foreground)]">URL Handle：</span>/products/${escapeHtml(item.slug)}
+              </div>
+              <div class="mt-2 pt-2 border-t border-[var(--card-border)] text-xs text-[var(--muted-foreground)] leading-relaxed">
+                <span class="font-semibold text-[var(--foreground)]">Meta Description (${item.metaDesc.length}/160)：</span>${escapeHtml(item.metaDesc)}
+              </div>
             </div>
 
             <div class="space-y-1.5">
@@ -1991,7 +2105,9 @@
             <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
               <div class="flex flex-wrap items-center gap-2">
                 <button type="button" class="btn-copy-title px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium hover:opacity-95 cursor-pointer" data-idx="${idx}">复制标题</button>
-                <button type="button" class="btn-copy-kit px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制完整 SEO 上架包</button>
+                <button type="button" class="btn-copy-meta px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制 Meta 描述</button>
+                <button type="button" class="btn-copy-url px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制 URL</button>
+                <button type="button" class="btn-copy-kit px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">复制完整 SEO 包</button>
                 <button type="button" class="btn-save-title px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium cursor-pointer" data-idx="${idx}">
                   ${isSaved ? "★ 已收藏" : "☆ 收藏备选"}
                 </button>
@@ -2008,8 +2124,10 @@
     function renderSerpPreview() {
       const item = state.generatedTitles[state.activeSerpIdx] || state.generatedTitles[0];
       if (!item) return;
-      const maxChars = state.serpMode === "desktop" ? 60 : 55;
+      const maxChars = state.serpMode === "desktop" ? 70 : 58;
       const truncated = item.title.length > maxChars ? item.title.slice(0, maxChars).trimEnd() + "..." : item.title;
+      const maxDesc = state.serpMode === "desktop" ? 160 : 118;
+      const descPreview = item.metaDesc.length > maxDesc ? item.metaDesc.slice(0, maxDesc).trimEnd() + "..." : item.metaDesc;
       const brandLabel = state.brand.trim() || "Cynosure Hair";
       const domain = state.brand.trim().toLowerCase().includes("cynosure") || !state.brand.trim()
         ? "www.cynosurehair.com"
@@ -2025,11 +2143,11 @@
           </div>
         </div>
         <div class="text-sm sm:text-base font-medium text-[var(--link)] leading-snug break-words">${escapeHtml(truncated)}</div>
-        <div class="text-xs text-[var(--muted-foreground)] leading-relaxed">${escapeHtml(item.metaDesc.slice(0, state.serpMode === "desktop" ? 148 : 112))}...</div>
+        <div class="text-xs text-[var(--muted-foreground)] leading-relaxed">${escapeHtml(descPreview)}</div>
         <div class="pt-1 text-xs">
-          ${item.title.length > maxChars
-            ? `<span class="text-[var(--warning)]">第 ${maxChars} 字符后省略（核心词已前置，建议作 H1 或 Shopping 标题）</span>`
-            : `<span class="text-[var(--success)]">✓ 完整展示零截断！最适合做 Google SEO Meta Title</span>`
+          ${item.title.length <= 70
+            ? `<span class="text-[var(--success)]">✓ 符合 Shopify 70 字符上限 (${item.title.length}/70) · Meta ${item.metaDesc.length}/160，首屏展示极佳</span>`
+            : `<span class="text-[var(--warning)]">共 ${item.title.length} 字符（核心词已前置，适合商品页 H1 主标题或 Shopping 标题）</span>`
           }
         </div>
       `;
@@ -2045,7 +2163,7 @@
       let englishQuery = q;
       if (/[\u4e00-\u9fa5]/.test(q)) {
         const s = parseUserQuery(q);
-        const parts = [...s.colors, ...s.textures, ...s.styles, ...s.laces, ...s.wears, ...s.features];
+        const parts = [...s.colors, ...s.textures, ...s.partings, ...s.styles, ...s.laces, ...s.wears, ...s.features];
         if (parts.length) englishQuery = parts.join(" ").toLowerCase();
       }
 
@@ -2330,6 +2448,7 @@
       const brand = state.includeBrand && state.brand.trim() ? state.brand.trim() : "";
       const styleNoWig = (p.styles[0] || "").replace(/\s+Wigs?$/i, "").trim();
       const texture = p.textures[0] || "";
+      const parting = p.partings[0] || "";
       const color = p.colors[0] || "";
       const lace = p.laces[0] || "";
       const preCut = p.features.find(f => /pre-cut/i.test(f)) || "";
@@ -2337,6 +2456,7 @@
       const bangs = p.features.find(f => /bangs/i.test(f)) || "";
       const otherFeats = p.features.filter(f => f !== preCut && f !== draw && f !== bangs);
       const fullLace = lace ? (preCut && !/pre-cut/i.test(lace) ? `${lace} ${preCut}` : lace) : preCut;
+      const laceCompact = fullLace.replace(/\bPre-Cut\s+HD\s+Lace\b/i, "HD Lace").replace(/\bPre-Cut\s+Lace\b/i, "Lace");
       const mat = p.materials[0] || "100% Human Hair";
       const matShort = mat.replace(/^100%\s*/i, "");
       const hasGlue = p.wears.some(w => /glueless/i.test(w)) || p.impliedGlueless;
@@ -2344,16 +2464,34 @@
       const dens = p.densities[0] || "";
       const customs = p.customs.join(" ");
 
-      const hasBody = Boolean((color && color !== "Natural Black") || customs || texture || styleNoWig);
+      const hasBody = Boolean((color && color !== "Natural Black") || customs || texture || parting || styleNoWig);
       const luvmeLeft = hasBody
-        ? cleanTitleAssembly([cleanTitleAssembly([color && color !== "Natural Black" ? color : "", customs, texture, styleNoWig]) + " Wig", bangs])
+        ? cleanTitleAssembly([cleanTitleAssembly([color && color !== "Natural Black" ? color : "", customs, texture, parting, styleNoWig]) + " Wig", bangs])
         : cleanTitleAssembly([fullLace || "HD Lace", "Wig", bangs]);
-      const luvmeRight = hasBody
-        ? cleanTitleAssembly([hasGlue ? "Glueless" : "", fullLace, !fullLace ? draw.replace(/^with\s+/i, "") : "", matShort])
-        : cleanTitleAssembly([hasGlue ? "Glueless" : "", draw.replace(/^with\s+/i, ""), matShort]);
-      const luvmeRewrite = `${luvmeLeft} | ${luvmeRight}${brand ? ` - ${brand}` : ""}`.replace(/\s{2,}/g, " ").trim();
-      const uniceRewrite = cleanTitleAssembly([brand, color && color !== "Natural Black" ? color : "", lenSpec, customs, texture, styleNoWig, fullLace, hasGlue ? "Glueless" : "", matShort, "Wig", bangs, draw, dens, otherFeats.slice(0, 2).join(" ")]);
-      const nadulaRewrite = cleanTitleAssembly([brand, hasGlue ? "Wear and Go" : "", color, lenSpec, customs, texture, styleNoWig, fullLace, hasGlue ? "Glueless" : "", mat, "Wig", bangs, draw, dens, hasGlue ? "Put On and Go" : "Ready to Wear", otherFeats.join(" "), "Beginner Friendly"]);
+      const brandSuf = brand ? ` - ${brand}` : "";
+      const drawS = draw.replace(/^with\s+/i, "");
+      const auditRights = hasBody
+        ? [
+            cleanTitleAssembly([hasGlue ? "Glueless" : "", fullLace, !fullLace ? drawS : "", matShort]),
+            cleanTitleAssembly([hasGlue ? "Glueless" : "", fullLace]),
+            cleanTitleAssembly([hasGlue ? "Glueless" : "", laceCompact]),
+            hasGlue ? "Glueless" : matShort
+          ]
+        : [
+            cleanTitleAssembly([hasGlue ? "Glueless" : "", drawS, matShort]),
+            cleanTitleAssembly([hasGlue ? "Glueless" : "", drawS]),
+            cleanTitleAssembly([hasGlue ? "Glueless" : "", matShort])
+          ];
+      const auditCands = [
+        ...auditRights.filter(Boolean).map(r => `${luvmeLeft} | ${r}${brandSuf}`),
+        ...auditRights.filter(Boolean).map(r => `${luvmeLeft} | ${r}`),
+        `${luvmeLeft}${brandSuf}`,
+        luvmeLeft
+      ].map(s => s.replace(/\s{2,}/g, " ").trim());
+      let luvmeRewrite = auditCands.find(c => c.length <= 70) || auditCands[auditCands.length - 1];
+      if (luvmeRewrite.length > 70) luvmeRewrite = luvmeRewrite.slice(0, 70).replace(/\s+\S*$/, "").replace(/[|\-,\s]+$/, "").trim();
+      const uniceRewrite = cleanTitleAssembly([brand, color && color !== "Natural Black" ? color : "", lenSpec, customs, texture, parting, styleNoWig, fullLace, hasGlue ? "Glueless" : "", matShort, "Wig", bangs, draw, dens, otherFeats.slice(0, 2).join(" ")]);
+      const nadulaRewrite = cleanTitleAssembly([brand, hasGlue ? "Wear and Go" : "", color, lenSpec, customs, texture, parting, styleNoWig, fullLace, hasGlue ? "Glueless" : "", mat, "Wig", bangs, draw, dens, hasGlue ? "Put On and Go" : "Ready to Wear", otherFeats.join(" "), "Beginner Friendly"]);
 
       const scoreColor = analysis.score >= 82 ? "text-[var(--success)]" : analysis.score >= 62 ? "text-[var(--warning)]" : "text-[var(--error)]";
 
@@ -2543,6 +2681,12 @@
 
       const copyTitleBtn = e.target.closest(".btn-copy-title");
       if (copyTitleBtn) { const item = state.generatedTitles[Number(copyTitleBtn.dataset.idx)]; if (item) copyText(item.title, "已复制产品标题"); return; }
+
+      const copyMetaBtn = e.target.closest(".btn-copy-meta");
+      if (copyMetaBtn) { const item = state.generatedTitles[Number(copyMetaBtn.dataset.idx)]; if (item) copyText(item.metaDesc, "已复制 Shopify Meta Description"); return; }
+
+      const copyUrlBtn = e.target.closest(".btn-copy-url");
+      if (copyUrlBtn) { const item = state.generatedTitles[Number(copyUrlBtn.dataset.idx)]; if (item) copyText(item.slug, "已复制 Shopify URL Handle"); return; }
 
       const copyKitBtn = e.target.closest(".btn-copy-kit");
       if (copyKitBtn) {
